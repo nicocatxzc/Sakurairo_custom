@@ -113,6 +113,58 @@
         }
     }
 
+    // 窄屏排布：头像与昵称同行，邮箱、网站各占一行；
+    // 勾选项也逐行排列——挤在一行时中文没有断行点，会被压成竖排单字
+    @media (max-width: 860px) {
+        .infos {
+            flex-wrap: wrap;
+            gap: 0.6rem 0.5rem;
+
+            .comment-form-author {
+                flex: 1 1 0;
+                min-width: 0;
+            }
+
+            .comment-form-email,
+            .comment-form-url {
+                flex: 1 1 100%;
+            }
+
+            input {
+                width: 100%;
+            }
+        }
+
+        .checks {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 0.6rem;
+
+            > label,
+            > p {
+                display: flex;
+                align-items: center;
+                gap: 0.35rem;
+            }
+
+            .captcha {
+                max-width: 100%;
+            }
+
+            // 极验的按钮宽度是 SDK 写死的，窄屏会顶出表单；让它跟着容器收缩，
+            // 按钮里的文字与图标按比例排布，不会变形
+            .captcha.geetest {
+                width: 100%;
+
+                .geetest_captcha,
+                .geetest_holder {
+                    width: 100%;
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+
     .functions {
         display: flex;
         flex-flow: row-reverse;
