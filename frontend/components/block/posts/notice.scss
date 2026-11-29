@@ -25,6 +25,9 @@
     }
 
     .icon {
+        // 文字很长时 span 的 max-content 基准会把负空间按比例分给图标，
+        // 图标没有最小宽度会被压成几像素宽，这里必须禁止收缩
+        flex: 0 0 1.5rem;
         height: 1.5rem;
         width: 1.5rem;
         margin-right: 1.5rem;
