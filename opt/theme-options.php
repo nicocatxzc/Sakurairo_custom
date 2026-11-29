@@ -2023,6 +2023,13 @@ if (class_exists('Sakurairo_CSF')) {
                 'default' => true
             ],
 
+            [
+                'id' => 'shuoshuo_show_actions',
+                'type' => 'switcher',
+                'title' => __('说说卡片底部显示快捷选项', 'sakurairo'),
+                'default' => true
+            ],
+
         ]
     ]);
 

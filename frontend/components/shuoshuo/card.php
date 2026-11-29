@@ -42,28 +42,30 @@ $emotion_style = $emotion_color === '' ? '' : safecss_filter_attr('background-co
 
     <div class="shuoshuo-body"><?= apply_filters('the_content', get_the_content()) ?></div>
 
-    <footer class="shuoshuo-actions">
-        <button
-            type="button"
-            class="shuoshuo-comments-toggle widget-button"
-            data-shuoshuo-comments="<?= $shuoshuo_id ?>"
-            data-shuoshuo-permalink="<?= esc_url(get_permalink()) ?>"
-            aria-expanded="false"
-            aria-controls="shuoshuo-comments-<?= $shuoshuo_id ?>">
-            <i class="fa-icon-solid fa-comment"></i>
-            <span><?= __("评论", "sakurairo") ?></span>
-            <span class="shuoshuo-comment-count"><?= (int) get_comments_number() ?></span>
-        </button>
-        <a class="shuoshuo-permalink" href="<?= esc_url(get_permalink()) ?>" aria-label="<?= esc_attr__("查看这条说说", "sakurairo") ?>">
-            <i class="fa-icon-solid fa-angle-right"></i>
-        </a>
-        <?php if (current_user_can('edit_post', $shuoshuo_id)): ?>
-            <a class="shuoshuo-edit no-pjax" href="<?= esc_url((string) get_edit_post_link($shuoshuo_id)) ?>">
-                <i class="fa-icon-solid fa-pen-to-square"></i>
-                <?= __("编辑", "sakurairo") ?>
+    <?php if (iro_opt('shuoshuo_show_actions', true)): ?>
+        <footer class="shuoshuo-actions">
+            <button
+                type="button"
+                class="shuoshuo-comments-toggle widget-button"
+                data-shuoshuo-comments="<?= $shuoshuo_id ?>"
+                data-shuoshuo-permalink="<?= esc_url(get_permalink()) ?>"
+                aria-expanded="false"
+                aria-controls="shuoshuo-comments-<?= $shuoshuo_id ?>">
+                <i class="fa-icon-solid fa-comment"></i>
+                <span><?= __("评论", "sakurairo") ?></span>
+                <span class="shuoshuo-comment-count"><?= (int) get_comments_number() ?></span>
+            </button>
+            <a class="shuoshuo-permalink" href="<?= esc_url(get_permalink()) ?>" aria-label="<?= esc_attr__("查看这条说说", "sakurairo") ?>">
+                <i class="fa-icon-solid fa-angle-right"></i>
             </a>
-        <?php endif; ?>
-    </footer>
+            <?php if (current_user_can('edit_post', $shuoshuo_id)): ?>
+                <a class="shuoshuo-edit no-pjax" href="<?= esc_url((string) get_edit_post_link($shuoshuo_id)) ?>">
+                    <i class="fa-icon-solid fa-pen-to-square"></i>
+                    <?= __("编辑", "sakurairo") ?>
+                </a>
+            <?php endif; ?>
+        </footer>
+    <?php endif; ?>
 
     <section
         class="shuoshuo-panel"
