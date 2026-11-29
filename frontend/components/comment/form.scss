@@ -205,12 +205,27 @@
                 display: none;
             }
 
-            input:checked + i {
-                color: var(--active-color);
+            i {
+                transition: color 0.2s ease;
             }
 
+            // 勾选态：图标与描边一起换成主题色
             &:has(input:checked) {
                 border: var(--border-active);
+
+                i {
+                    color: var(--active-color);
+                }
+            }
+
+            // 勾选 + 悬浮：底色已经落到主题色系，主题色图标会糊进背景里；
+            // 图标改用按钮文字色，底色取浅一档的悬浮色，主题色描边仍然可辨
+            &:has(input:checked):hover {
+                background-color: var(--button-hover-bg);
+
+                i {
+                    color: var(--button-text);
+                }
             }
         }
 
