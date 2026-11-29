@@ -1,5 +1,6 @@
 import api from "../../app/utils/api";
 import classicPagination from "../../app/utils/classicPagination";
+import { enhanceContent } from "../post/render";
 
 _iro.hooks.onPageLoaded(() => {
     let postList = document.querySelector(".post-list");
@@ -124,6 +125,10 @@ _iro.hooks.onPageLoaded(() => {
                     });
 
                     postList.insertAdjacentHTML("beforeend", res.data);
+
+                    // 新插入的卡片同样要补灯箱与代码高亮
+                    enhanceContent(postList);
+
                     next_page.parentElement.remove();
 
                     // 会导致 swup 混乱

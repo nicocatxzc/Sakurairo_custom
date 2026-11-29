@@ -1,0 +1,276 @@
+.shuoshuo-card {
+    position: relative;
+    margin: 1rem 0;
+    padding: 1.6rem 1.75rem 0;
+    border: var(--border-sketch);
+    border-radius: var(--post-card-border-radius, 0.7rem);
+    background-color: var(--widget-background-color);
+    box-shadow: var(--widget-shadow-shine);
+    color: var(--word-color-first);
+    overflow-wrap: anywhere;
+
+    & + & {
+        margin-top: 1rem;
+    }
+
+    .shuoshuo-meta {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        min-width: 0;
+        margin-bottom: 1.1rem;
+    }
+
+    .shuoshuo-avatar {
+        position: relative;
+        flex: 0 0 2.75rem;
+        line-height: 0;
+
+        img {
+            display: block;
+            width: 2.75rem;
+            height: 2.75rem;
+            border: 0.125rem solid var(--border-color-shine);
+            border-radius: 50%;
+            box-shadow: var(--widget-shadow-shine);
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        &:hover img {
+            transform: rotate(360deg);
+        }
+    }
+
+    .shuoshuo-avatar-badge {
+        position: absolute;
+        right: -0.2rem;
+        bottom: 0;
+        min-width: 1.25rem;
+        padding: 0.15rem 0.35rem;
+        border-radius: 1.875rem;
+        background-color: var(--active-color);
+        color: #fff;
+        font-size: 0.75rem;
+        line-height: 1.4;
+        text-align: center;
+    }
+
+    .shuoshuo-author-line {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 0.2rem 0.6rem;
+        min-width: 0;
+    }
+
+    .shuoshuo-author {
+        color: var(--word-color-first);
+        font-size: 0.95rem;
+        font-weight: 600;
+        line-height: 1.6;
+    }
+
+    .shuoshuo-time {
+        color: var(--word-color-third);
+        font-size: 0.75rem;
+        line-height: 1.6;
+
+        time {
+            font-variant-numeric: tabular-nums;
+        }
+    }
+
+    .shuoshuo-title {
+        margin: 0 0 0.75rem;
+        font-size: 1rem;
+        font-weight: 700;
+        line-height: 1.9;
+        letter-spacing: 0;
+
+        a {
+            color: var(--word-color-first);
+
+            &:hover {
+                color: var(--active-color);
+            }
+        }
+    }
+
+    .shuoshuo-body {
+        min-width: 0;
+        font-size: 0.95rem;
+        line-height: 1.9;
+
+        p {
+            margin: 0 0 0.875rem;
+            font-size: inherit;
+            line-height: inherit;
+        }
+
+        > :last-child {
+            margin-bottom: 0;
+        }
+
+        :is(img, video, iframe, embed, object, figure, .wp-block-gallery) {
+            max-width: 100%;
+        }
+
+        :is(img, video) {
+            height: auto;
+            border-radius: 0.6rem;
+        }
+
+        figure {
+            margin: 1rem 0;
+        }
+
+        :is(audio, iframe) {
+            width: 100%;
+        }
+
+        :is(.alignwide, .alignfull) {
+            width: 100%;
+            max-width: 100%;
+            margin-right: 0;
+            margin-left: 0;
+        }
+
+        :is(pre, .highlight-wrap, .wp-block-table) {
+            max-width: 100%;
+            overflow-x: auto;
+        }
+
+        pre {
+            white-space: pre;
+            overflow-wrap: normal;
+        }
+
+        > table {
+            display: block;
+            max-width: 100%;
+            overflow-x: auto;
+        }
+
+        :is(ul, ol) {
+            padding: 0.375rem 0.5rem 0.375rem 1.5rem;
+        }
+
+        blockquote {
+            margin: 1rem 0;
+            padding: 0.625rem 1.125rem;
+        }
+    }
+
+    .shuoshuo-actions {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.375rem 1rem;
+        min-height: 3.5rem;
+        margin-top: 1.25rem;
+        border-top: var(--border-sketch);
+
+        :is(button, a) {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            margin: 0;
+            padding: 0.5rem 0;
+            border: 0;
+            border-radius: 0.3rem;
+            background: none;
+            box-shadow: none;
+            color: var(--word-color-third);
+            font: inherit;
+            font-size: 0.75rem;
+            line-height: 1.5;
+            text-decoration: none;
+            cursor: pointer;
+
+            &:hover,
+            &:focus-visible {
+                color: var(--active-color);
+            }
+        }
+
+        .shuoshuo-comments-toggle.is-open {
+            color: var(--active-color);
+        }
+
+        .shuoshuo-permalink {
+            margin-left: auto;
+        }
+    }
+
+    .shuoshuo-panel {
+        margin: 0 -1.75rem;
+        padding: 1.375rem 1.75rem 1.625rem;
+        border-top: var(--border-sketch);
+        border-radius: 0 0 var(--post-card-border-radius, 0.7rem) var(--post-card-border-radius, 0.7rem);
+        background-color: rgba(var(--widget-background-reverse), 0.035);
+
+        .comment-list-title {
+            margin-bottom: 1rem;
+        }
+    }
+
+    .shuoshuo-panel-status,
+    .shuoshuo-comments-closed,
+    .shuoshuo-noscript {
+        margin: 0 0 1rem;
+        color: var(--word-color-third);
+        font-size: 0.8125rem;
+        line-height: 1.7;
+
+        &.is-error {
+            color: #b84654;
+        }
+    }
+
+    .shuoshuo-panel-retry {
+        margin-left: 0.5rem;
+        padding: 0.25rem 0.75rem;
+        border: var(--border-sketch);
+        border-radius: 0.375rem;
+        background-color: var(--widget-background-color);
+        color: var(--word-color-first);
+        font: inherit;
+        font-size: 0.75rem;
+        cursor: pointer;
+
+        &:hover {
+            color: var(--active-color);
+        }
+    }
+}
+
+@media (max-width: 600px) {
+    .shuoshuo-card {
+        padding: 1.25rem 1.1rem 0;
+
+        .shuoshuo-avatar {
+            flex-basis: 2.375rem;
+
+            img {
+                width: 2.375rem;
+                height: 2.375rem;
+            }
+        }
+
+        .shuoshuo-body {
+            font-size: 0.875rem;
+        }
+
+        .shuoshuo-panel {
+            margin: 0 -1.1rem;
+            padding: 1.125rem 1.1rem 1.25rem;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .shuoshuo-card .shuoshuo-avatar:hover img {
+        transform: none;
+    }
+}

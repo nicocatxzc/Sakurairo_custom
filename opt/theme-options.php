@@ -1247,6 +1247,14 @@ if (class_exists('Sakurairo_CSF')) {
                 'library' => 'image',
             ],
 
+            [
+                'id' => 'shuoshuo_auto_organize',
+                'type' => 'text',
+                'title' => __('自动整理', 'sakurairo'),
+                'desc' => __('将新增说说自动追加到对应名称的分类中，匹配对应名称的category，为空或无匹配则不启用', 'sakurairo'),
+                'default' => '',
+            ],
+
         ]
     ]);
 

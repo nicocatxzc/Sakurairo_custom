@@ -8,6 +8,8 @@ import "./navbar/index"
 import "./page/index"
 // 文章
 import "./post/index"
+// 说说
+import "./shuoshuo/index"
 // 评论
 import "./comment/index"
 // 站点全局

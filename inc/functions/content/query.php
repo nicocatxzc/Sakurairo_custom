@@ -6,7 +6,10 @@ function customize_query_functions($query)
     if ($query->is_main_query() && !is_admin()) {
         // 主页显示类型
         if (is_home()) {
-            $post_types = array('post', 'shuoshuo');
+            $post_types = array('post');
+            if (iro_opt('post_list_with_shuoshuo', true)) {
+                $post_types[] = 'shuoshuo';
+            }
             $query->set('post_type', $post_types);
         } elseif (is_search()) {
             // 搜索页结果
@@ -54,9 +57,14 @@ function customize_query_functions($query)
                 )
             );
             $query->set('tax_query', $tax_query);
-        } elseif (is_archive() || is_category() || is_author()) {
-            // 保持其他页面的原有逻辑
+        } elseif (is_post_type_archive('shuoshuo')) {
+            // 说说归档由 CPT 自带的查询决定
+        } elseif (is_author()) {
+            // 作者页与原版一致：文章与说说混排
             $query->set('post_type', array('post', 'shuoshuo'));
+        } elseif (is_archive() || is_category()) {
+            // 分类、标签等归档只出文章
+            $query->set('post_type', array('post'));
         }
     }
 }

@@ -1,0 +1,32 @@
+.shuoshuo-header {
+    padding-top: 8rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+
+    .shuoshuo-header-eyebrow {
+        margin: 0 0 0.5rem;
+        color: var(--active-color);
+        font-size: 0.75rem;
+        letter-spacing: 0.12em;
+    }
+
+    h1 {
+        margin: 0 0 0.75rem;
+        color: var(--word-color-first);
+        font-size: clamp(1.6rem, 4vw, 2.1rem);
+        font-weight: var(--global-font-weight, 500);
+    }
+
+    .shuoshuo-header-count {
+        margin: 0;
+        color: var(--word-color-third);
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .shuoshuo-header {
+        padding-top: 6rem;
+        margin-bottom: 1.75rem;
+    }
+}

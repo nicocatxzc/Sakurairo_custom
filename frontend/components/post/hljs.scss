@@ -1,7 +1,9 @@
 // 导入 highlight.js 主题
 @import "highlight.js/styles/github-dark.css";
 
-.post-content {
+// 说说正文也会跑同一套代码高亮，块样式必须覆盖到
+.post-content,
+.shuoshuo-body {
     pre.code {
         position: relative;
         line-height: 1.6;

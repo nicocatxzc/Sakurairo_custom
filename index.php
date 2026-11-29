@@ -13,6 +13,17 @@ global $iro_only_template;
             comments_template();
         endif;
     }
+    if ($iro_only_template == "shuoshuo_comments") {
+        // 说说卡片的评论面板：整段复用主题评论模板，需要外层结构所以先去掉片段标记
+        if (!post_password_required()) {
+            if (get_post_field('comment_status', get_queried_object_id()) == 'open') {
+                $GLOBALS['iro_only_template'] = '';
+                require_once get_theme_file_path('/comments.php');
+            } else {
+                echo '<p class="shuoshuo-comments-closed">' . esc_html__('评论已关闭', 'sakurairo') . '</p>';
+            }
+        }
+    }
     if ($iro_only_template == "bangumi_list") {
         require_once get_theme_file_path('/frontend/components/block/pages/bangumi.php');
     }

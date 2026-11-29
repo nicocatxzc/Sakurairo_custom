@@ -2,8 +2,11 @@ import { createApp } from "vue";
 
 let smilesApp = null;
 let smilesSlot = null;
+let mounting = null;
 
-function unmountSmiles() {
+export function unmountSmiles() {
+    mounting = null;
+
     smilesApp?.unmount();
     smilesApp = null;
 
@@ -11,20 +14,31 @@ function unmountSmiles() {
     smilesSlot = null;
 }
 
-async function mountSmiles() {
+export async function mountSmiles() {
     if (smilesApp || !document.getElementById("emotion-toggle")) return;
+    if (mounting) return mounting;
 
-    const { default: Smiles } = await import("./Smiles.vue");
-    if (smilesApp) return;
+    mounting = (async () => {
+        const { default: Smiles } = await import("./Smiles.vue");
 
-    smilesSlot = document.createElement("div");
-    smilesSlot.id = "iro-smiles-slot";
-    document.body.appendChild(smilesSlot);
+        // 动态导入期间面板可能已经被关掉了，开关不在就别再挂
+        if (smilesApp || !document.getElementById("emotion-toggle")) return;
 
-    smilesApp = createApp(Smiles);
-    smilesApp.mount(smilesSlot);
+        smilesSlot = document.createElement("div");
+        smilesSlot.id = "iro-smiles-slot";
+        document.body.appendChild(smilesSlot);
 
-    _iro.hooks["pjax:success"].add(unmountSmiles, { once: true });
+        smilesApp = createApp(Smiles);
+        smilesApp.mount(smilesSlot);
+
+        _iro.hooks["pjax:success"].add(unmountSmiles, { once: true });
+    })();
+
+    try {
+        await mounting;
+    } finally {
+        mounting = null;
+    }
 }
 
 _iro.hooks.onPageLoaded(mountSmiles);

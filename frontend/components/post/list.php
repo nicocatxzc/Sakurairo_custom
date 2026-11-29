@@ -14,7 +14,9 @@
     <?php if (have_posts()): ?>
         <?php while (have_posts()) : the_post(); ?>
             <?php
-            if (!has_post_thumbnail()&&iro_opt("post_card_image")=="only_feather_image") :
+            if (get_post_type() === 'shuoshuo') :
+                require get_theme_file_path('/frontend/components/shuoshuo/card.php');
+            elseif (!has_post_thumbnail()&&iro_opt("post_card_image")=="only_feather_image") :
                 require get_theme_file_path('/frontend/components/post/card/simple.php');
             elseif (iro_opt('post_card_with_image_design') === 'ticket') :
                 require get_theme_file_path('/frontend/components/post/card/ticket.php');

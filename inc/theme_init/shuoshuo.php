@@ -174,3 +174,58 @@ function save_custom_meta_box($post_id)
     }
 }
 add_action('save_post', 'save_custom_meta_box');
+
+/**
+ * 把新增的说说追加到「自动整理」里填写的同名分类
+ *
+ * 追加而不是覆盖：编辑器里手动选的分类要保留。编辑器会在 wp_insert_post 之后
+ * 再用 wp_set_object_terms 整体覆盖分类，所以 REST 与经典编辑器两侧各补一次。
+ */
+function iro_shuoshuo_auto_organize(WP_Post $post): void
+{
+    if ($post->post_type !== 'shuoshuo' || wp_is_post_revision($post) || wp_is_post_autosave($post)) {
+        return;
+    }
+
+    $category_name = trim((string) iro_opt('shuoshuo_auto_organize', ''));
+    if ($category_name === '') {
+        return;
+    }
+
+    $category = get_term_by('name', $category_name, 'category')
+        ?: get_term_by('slug', sanitize_title($category_name), 'category');
+
+    if (!$category instanceof WP_Term) {
+        return;
+    }
+
+    wp_set_post_terms($post->ID, [$category->term_id], 'category', true);
+}
+
+add_action('wp_after_insert_post', function ($post_id, WP_Post $post, $update) {
+    if ($post->post_type !== 'shuoshuo' || $update) {
+        return;
+    }
+
+    // 编辑器会在 wp_insert_post 之后再用 wp_set_object_terms 整体覆盖分类，
+    // 先记下这条新说说，留给 edit_post / rest_after_insert 阶段补最后一次
+    $GLOBALS['iro_shuoshuo_new_ids'][$post_id] = true;
+
+    iro_shuoshuo_auto_organize($post);
+}, 20, 3);
+
+add_action('edit_post', function ($post_id, WP_Post $post) {
+    if (empty($GLOBALS['iro_shuoshuo_new_ids'][$post_id])) {
+        return;
+    }
+
+    unset($GLOBALS['iro_shuoshuo_new_ids'][$post_id]);
+
+    iro_shuoshuo_auto_organize($post);
+}, 20, 2);
+
+add_action('rest_after_insert_shuoshuo', function (WP_Post $post, $request, $creating) {
+    if ($creating) {
+        iro_shuoshuo_auto_organize($post);
+    }
+}, 20, 3);

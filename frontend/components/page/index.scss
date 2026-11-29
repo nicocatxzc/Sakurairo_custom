@@ -3,6 +3,7 @@
 @use "./archive.scss" as page-category;
 @use "./author.scss" as page-author;
 @use "./search.scss" as page-search;
+@use "./shuoshuo.scss" as page-shuoshuo;
 
 // 模板页面是一整页的应用式排版，正文列固定铺到 80rem。
 // 列宽（--layout-column-max）与列里文字的宽度（--layout-content-max）分开加宽：

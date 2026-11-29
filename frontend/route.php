@@ -26,6 +26,9 @@ switch (true) {
     case is_author():
         define('IRO_PAGE_ROUTE', 'author');
         break;
+    case is_post_type_archive('shuoshuo'):
+        define('IRO_PAGE_ROUTE', 'shuoshuo');
+        break;
     case is_archive():
         define('IRO_PAGE_ROUTE', 'archive');
         break;
