@@ -213,7 +213,7 @@ input[type=checkbox]:checked::before {
 
 // Github OAuth 
 .iro-github-oa {
-    margin: 0 0 16px;
+    margin: 0 0 16px 0!important;
     display: flex;
 
     .iro-github-oa-button {
