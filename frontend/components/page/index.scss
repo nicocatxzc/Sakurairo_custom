@@ -5,7 +5,13 @@
 @use "./search.scss" as page-search;
 
 // 模板页面是一整页的应用式排版，正文列固定铺到 80rem。
-.layout-grid:has(.page-template:not(.page-links)) {
+// 列宽（--layout-column-max）与列里文字的宽度（--layout-content-max）分开加宽：
+// 只加宽列本身会让评论区等其它容器跟着变宽，所以文字宽度只给模板所在的 .content
+.layout-grid > .pjax-main > :has(.page-template:not(.page-links)) {
+    --layout-column-max: 80rem;
+}
+
+.content:has(.page-template:not(.page-links)) {
     --layout-content-max: 80rem;
 }
 

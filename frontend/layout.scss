@@ -12,6 +12,9 @@
     // 设置项给出的尺寸；正文宽度同时决定 .container 里文字的宽度
     // 夹到选项允许的区间，手输越界的值不会把版面撑坏
     --layout-content-max: clamp(600px, var(--iro-content-width, 860px), 1280px);
+    // 正文列的宽度。与文字宽度分开：模板页只把列加宽，
+    // 列里的非模板容器（评论区等）仍按 --layout-content-max 保持设置宽度
+    --layout-column-max: var(--layout-content-max);
     --layout-side-width: clamp(180px, var(--iro-side-width, 200px), 280px);
     // 正文最小宽度：视口再窄就收掉侧栏（见文件末尾断点）
     --layout-content-min: 680px;
@@ -62,7 +65,7 @@
     > .pjax-main
     > :not(.page-header):not(.site-side-bar):not(.layout-grid) {
     flex: 1 1 0;
-    max-width: var(--layout-content-max);
+    max-width: var(--layout-column-max);
     min-width: min(var(--layout-content-min), 100%);
     min-height: 85dvh;
 }
@@ -71,7 +74,7 @@
 .layout-grid
     > :not(.site-side-bar):not(.page-header):not(.pjax-main):not(.layout-grid) {
     flex: 1 1 0;
-    max-width: var(--layout-content-max);
+    max-width: var(--layout-column-max);
     min-width: min(var(--layout-content-min), 100%);
     min-height: 85dvh;
 }
