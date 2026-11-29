@@ -91,7 +91,7 @@ function iro_restore_classic_editor_layout()
 
     $screen = get_current_screen();
 
-    if (! $screen || $screen->base !== 'post' || ! in_array($screen->post_type, ['post', 'page'], true)) {
+    if (! $screen || $screen->base !== 'post' || ! in_array($screen->post_type, ['post', 'page', 'shuoshuo'], true)) {
         return;
     }
 
