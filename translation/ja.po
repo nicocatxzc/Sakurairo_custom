@@ -3434,7 +3434,1043 @@ msgstr ""
 "data.jsdelivr.com/v1/package/gh/mirai-mamori/Sakurairo/badge\"  alt=\"テーマ"
 "CDNリソースアクセス数\" style=\"border-radius: 3px;\" />"
 
-#, fuzzy
+#: frontend/components/page/default.php:18
+msgid "你访问的页面可能已被删除，或者链接有误。"
+msgstr "アクセスしたページは削除されたか、リンクが誤っている可能性があります。"
+
+#: index.php:23
+msgid "评论已关闭"
+msgstr "コメントは無効です。"
+
+#: frontend/components/page/shuoshuo.php:14
+msgid "共 %s 条说说"
+msgstr "つぶやき %s 件"
+
+#: frontend/components/page/shuoshuo.php:10
+msgid "记录此刻"
+msgstr "この瞬間を記録する"
+
+#: frontend/components/shuoshuo/card.php:58
+msgid "查看这条说说"
+msgstr "このつぶやきを見る"
+
+#: frontend/components/shuoshuo/card.php:73
+msgid "说说评论"
+msgstr "つぶやきのコメント"
+
+#: frontend/components/shuoshuo/card.php:78
+msgid "查看及发表评论"
+msgstr "コメントの閲覧・投稿"
+
+#: frontend/components/shuoshuo/card.php:55
+msgid "评论"
+msgstr "コメント"
+
+#: inc/functions/i18n/admin.php:230
+msgid "原文重新发布后，其余语言版本会在前台挂出「译文可能已过期」的提示；把译文核对一遍并重新发布即视为已对齐。"
+msgstr "原文を再公開すると、他の言語版には「翻訳が古い可能性があります」の通知が表示されます。訳文を確認して再公開すると同期完了となります。"
+
+#: opt/theme-options.php:1183
+msgid ""
+"开启 PJAX 后，页脚中的自定义内容在页面导航后不会重载。可以在这里指定每次导航都需要重新加载的 JavaScript"
+" 与样式表资源路径，一行一个。页面加载成功后，这些资源会被重新加载一次。"
+msgstr ""
+"PJAX有効時、フッターのカスタムコンテンツはページ遷移後に再読み込みされません。毎回の遷移で再読み込みが必要なJavaScriptとスタイルシートのパ"
+"スを1行に1つずつ指定してください。ページ読み込み成功後に一度だけ再読み込みされます。"
+
+#: opt/customizer/init.php:359
+msgid "<p>区块化页面模板</p><p>启用后相关页面的外观与功能可能不再受主题设置项控制，其排版请前往「外观 → 设计」自行编辑</p>"
+msgstr ""
+"<p>ブロック化ページテンプレート</p><p>有効にすると、該当ページの外観や機能がテーマ設定の制御を受けなくなる場合があります。レイアウトは「外観"
+" → エディター」で編集してください</p>"
+
+#: frontend/components/navbar/lang_switcher.php:11
+msgid "切换语言"
+msgstr "言語を切り替える"
+
+#: frontend/components/block/widgets/menu.php:22
+msgid "展开子菜单"
+msgstr "サブメニューを開く"
+
+#: frontend/components/block/widgets/author.php:60, inc/functions/llms/llms-txt.php:62
+msgid "标签"
+msgstr "タグ"
+
+#: frontend/components/comment/ua.php:22
+msgid "来自："
+msgstr "から："
+
+#: frontend/components/post/translation_notice.php:24
+msgid "本页尚未翻译，以下内容为原文。"
+msgstr "このページはまだ翻訳されていません。以下は原文です。"
+
+#: frontend/components/post/translation_notice.php:26
+msgid "查看原文页面"
+msgstr "原文のページを見る"
+
+#: frontend/components/post/translation_notice.php:18
+msgid "查看最新原文"
+msgstr "最新の原文を見る"
+
+#: frontend/components/post/translation_notice.php:13
+msgid "原文已于 %s 更新，本页译文可能与之存在差异。"
+msgstr "原文は %s に更新されました。このページの翻訳はそれと異なる場合があります。"
+
+#: inc/functions/i18n/admin.php:128
+msgid "多语言"
+msgstr "多言語"
+
+#: inc/functions/i18n/admin.php:21
+msgid "无版本"
+msgstr "バージョンなし"
+
+#: inc/functions/i18n/admin.php:30
+msgid "待同步"
+msgstr "同期待ち"
+
+#: inc/functions/i18n/admin.php:33, inc/functions/i18n/admin.php:359
+msgid "未翻译"
+msgstr "未翻訳"
+
+#: inc/functions/i18n/admin.php:33
+msgid "已发布"
+msgstr "公開済み"
+
+#: inc/functions/i18n/admin.php:36
+msgid "草稿 / 待审"
+msgstr "下書き / 承認待ち"
+
+#: inc/functions/i18n/admin.php:136
+msgid "保存后自动建立语言关联。"
+msgstr "保存すると自動的に言語の関連付けが作成されます。"
+
+#: inc/functions/i18n/admin.php:139
+msgid "关联标识"
+msgstr "関連キー"
+
+#: inc/functions/i18n/admin.php:165
+msgid "同步原文的属性"
+msgstr "原文の属性を同期"
+
+#: inc/functions/i18n/admin.php:169
+msgid "把原文的分类、标签与特色图片等属性覆盖到本组的其它语言版本。"
+msgstr "原文のカテゴリー・タグ・アイキャッチ画像などの属性を、このグループの他の言語版に上書きします。"
+
+#: inc/functions/i18n/admin.php:182
+msgid "用编辑器里的 AI 区块翻译时，目标语言选「%s」。"
+msgstr "エディターのAIブロックで翻訳する際は、対象言語として「%s」を選択してください。"
+
+#: inc/functions/i18n/admin.php:218
+msgid "打开原文"
+msgstr "原文を編集"
+
+#: inc/functions/i18n/admin.php:221
+msgid "查看原文前台页面"
+msgstr "原文のフロントエンドページを見る"
+
+#: inc/functions/i18n/admin.php:203
+msgid "原文最后改动于 %1$s，本页译文对齐的是 %2$s 那一版。"
+msgstr "原文は %1$s に最終変更されました。このページの翻訳は %2$s 時点の版に対応しています。"
+
+#: inc/functions/i18n/admin.php:211
+msgid "译文已对齐原文 %s 那一版。"
+msgstr "この翻訳は %s 時点の原文に対応しています。"
+
+#: inc/functions/i18n/admin.php:207
+msgid "译文已落后，前台会提示读者。"
+msgstr "この翻訳は原文に遅れており、フロントエンドで読者に通知されます。"
+
+#: inc/functions/i18n/admin.php:253
+msgid "没有权限同步这篇内容的语言版本。"
+msgstr "このコンテンツの言語版を同期する権限がありません。"
+
+#: inc/functions/i18n/admin.php:275
+msgid "已把原文的属性同步到 %d 个语言版本。"
+msgstr "原文の属性を %d 個の言語版に同期しました。"
+
+#: inc/functions/i18n/admin.php:389
+msgid "按语言筛选"
+msgstr "言語で絞り込む"
+
+#: inc/functions/i18n/admin.php:391
+msgid "全部语言"
+msgstr "すべての言語"
+
+#: inc/functions/i18n/admin.php:338, inc/functions/i18n/taxonomy.php:107, inc/functions/i18n/taxonomy.php:108
+msgid "语言"
+msgstr "言語"
+
+#: inc/functions/i18n/taxonomy.php:110
+msgid "编辑语言"
+msgstr "言語を編集"
+
+#: inc/functions/i18n/taxonomy.php:109
+msgid "所有语言"
+msgstr "すべての言語"
+
+#: inc/functions/i18n/admin.php:355
+msgid "未标记"
+msgstr "未マーク"
+
+#: inc/functions/i18n/admin.php:368
+msgid "保存后建立关联"
+msgstr "保存後に関連付けを作成"
+
+#: opt/theme-options.php:2029, opt/customizer/init.php:2164
+msgid "说说卡片底部显示快捷选项"
+msgstr "つぶやきカードの下部にクイックアクションを表示"
+
+#: opt/customizer/init.php:2165
+msgid "关闭后说说卡片底部不再显示评论按钮与跳转链接"
+msgstr "無効にすると、つぶやきカードの下部にコメントボタンとリンクが表示されなくなります"
+
+#: opt/theme-options.php:1253
+msgid "自动整理"
+msgstr "自動整理"
+
+#: opt/theme-options.php:1254
+msgid "将新增说说自动追加到对应名称的分类中，匹配对应名称的category，为空或无匹配则不启用"
+msgstr "新しいつぶやきを、対応する名前のカテゴリーに自動的に追加します。空欄または一致なしの場合は無効"
+
+#: inc/api/github_oa.php:33
+msgid "Github OAuth 未启用。"
+msgstr "GitHub OAuthは無効です。"
+
+#: inc/api/github_oa.php:39
+msgid "请先登录后再绑定 Github 账号。"
+msgstr "GitHubアカウントの連携の前にログインしてください。"
+
+#: inc/functions/custom/github_oa.php:273
+msgid "站点未开放注册。"
+msgstr "このサイトは新規登録を受け付けていません。"
+
+#: inc/functions/custom/github_oa.php:277, inc/functions/custom/github_oa.php:504
+msgid "Github 未提供已验证邮箱，无法创建新账号。"
+msgstr "GitHubから確認済みのメールアドレスが提供されなかったため、新しいアカウントを作成できません。"
+
+#: inc/functions/custom/github_oa.php:318, inc/functions/custom/github_oa.php:503
+msgid "该 Github 账号已绑定到其他用户。"
+msgstr "このGitHubアカウントは既に他のユーザーに連携されています。"
+
+#: inc/functions/custom/github_oa.php:187
+msgid "换取 Github 访问令牌失败。"
+msgstr "GitHubアクセストークンの交換に失敗しました。"
+
+#: inc/functions/custom/github_oa.php:142
+msgid "Github 返回了无法解析的响应。"
+msgstr "GitHubから解析できない応答が返されました。"
+
+#: inc/functions/custom/github_oa.php:211
+msgid "Github 未返回用户身份信息。"
+msgstr "GitHubからユーザー情報が返されませんでした。"
+
+#: inc/functions/custom/github_oa.php:154
+msgid "Github 接口返回 HTTP %1$d：%2$s"
+msgstr "GitHub APIがHTTP %1$dを返しました：%2$s"
+
+#: inc/functions/custom/github_oa.php:352
+msgid "服务器未启用 openssl 扩展。"
+msgstr "サーバーでOpenSSL拡張が有効になっていません。"
+
+#: inc/functions/custom/github_oa.php:359
+msgid "Github App 私钥无法解析。"
+msgstr "GitHub Appの秘密鍵を解析できませんでした。"
+
+#: inc/functions/custom/github_oa.php:375
+msgid "Github App 私钥签名失败。"
+msgstr "GitHub Appの秘密鍵による署名に失敗しました。"
+
+#: inc/functions/custom/github_oa.php:420
+msgid "Client ID 或 Client Secret 未填写。"
+msgstr "Client IDまたはClient Secretが未入力です。"
+
+#: inc/functions/custom/github_oa.php:440
+msgid "Client ID 与 Client Secret 不匹配。"
+msgstr "Client IDとClient Secretが一致しません。"
+
+#: inc/functions/custom/github_oa.php:501
+msgid "换取 Github 访问令牌失败，请检查 Client ID 与 Client Secret。"
+msgstr "GitHubアクセストークンの交換に失敗しました。Client IDとClient Secretを確認してください。"
+
+#: inc/functions/custom/github_oa.php:500
+msgid "授权会话已失效，请重新发起。"
+msgstr "認証セッションが無効になりました。もう一度やり直してください。"
+
+#: inc/functions/custom/github_oa.php:499
+msgid "你取消了 Github 授权。"
+msgstr "GitHubの認証をキャンセルしました。"
+
+#: inc/functions/custom/github_oa.php:497
+msgid "已绑定 Github 账号。"
+msgstr "GitHubアカウントを連携しました。"
+
+#: inc/functions/custom/github_oa.php:498
+msgid "已解除 Github 账号绑定。"
+msgstr "GitHubアカウントの連携を解除しました。"
+
+#: inc/functions/custom/github_oa.php:502
+msgid "读取 Github 用户信息失败。"
+msgstr "GitHubユーザー情報の取得に失敗しました。"
+
+#: inc/functions/custom/github_oa.php:505
+msgid "Github 登录失败，请稍后重试。"
+msgstr "GitHubログインに失敗しました。後ほど再試行してください。"
+
+#: inc/functions/custom/github_oa.php:506
+msgid "解除绑定失败，请重试。"
+msgstr "連携解除に失敗しました。再試行してください。"
+
+#: inc/functions/custom/github_oa.php:557
+msgid "使用 Github 登录"
+msgstr "GitHubでログイン"
+
+#: inc/functions/custom/github_oa.php:557
+msgid "使用 Github 注册"
+msgstr "GitHubで登録"
+
+#: inc/functions/custom/github_oa.php:577
+msgid "Github 账号"
+msgstr "GitHubアカウント"
+
+#: inc/functions/custom/github_oa.php:584
+msgid "已绑定"
+msgstr "連携済み"
+
+#: inc/functions/custom/github_oa.php:586
+msgid "未绑定"
+msgstr "未連携"
+
+#: inc/functions/custom/github_oa.php:582
+msgid "绑定 Github 账号"
+msgstr "GitHubアカウントを連携"
+
+#: inc/functions/custom/github_oa.php:580
+msgid "解除绑定"
+msgstr "連携を解除"
+
+#: inc/functions/custom/github_oa.php:574
+msgid "Github OAuth"
+msgstr "GitHub OAuth"
+
+#: opt/theme-options.php:2985
+msgid "Github OAuth 自检"
+msgstr "GitHub OAuthセルフチェック"
+
+#: inc/functions/operator.php:118
+msgid "Github OAuth 自检结果"
+msgstr "GitHub OAuthセルフチェック結果"
+
+#: inc/functions/operator.php:122
+msgid "通过"
+msgstr "合格"
+
+#: inc/functions/operator.php:123
+msgid "失败"
+msgstr "失敗"
+
+#: inc/functions/custom/github_oa.php:483
+msgid "未填写"
+msgstr "未入力"
+
+#: inc/functions/custom/github_oa.php:484
+msgid "与 Github 返回的 %s 不一致"
+msgstr "GitHubから返された %s と一致しません"
+
+#: inc/functions/custom/github_oa.php:480
+msgid "Client ID 比对（github_oa_client_id）"
+msgstr "Client ID照合（github_oa_client_id）"
+
+#: inc/functions/custom/github_oa.php:467
+msgid "App 身份（github_oa_appid / github_oa_pem）"
+msgstr "App識別（github_oa_appid / github_oa_pem）"
+
+#: inc/functions/custom/github_oa.php:472
+msgid "OAuth 凭证（github_oa_client_id / github_oa_client_secret）"
+msgstr "OAuth資格情報（github_oa_client_id / github_oa_client_secret）"
+
+#: inc/api/gallery.php:146
+msgid "图片目录不存在且无法创建，请检查 iro_gallery_path 设置与目录权限。"
+msgstr "画像ディレクトリが存在せず作成もできません。iro_gallery_path 設定とディレクトリの権限を確認してください。"
+
+#: inc/api/gallery.php:180
+msgid "图片目录中没有可用的图片。"
+msgstr "画像ディレクトリに利用可能な画像がありません。"
+
+#: inc/functions/custom/login.php:214
+msgid "请完成验证。"
+msgstr "認証を完了してください。"
+
+#: inc/libs/Captcha.php:315
+msgid "验证码错误次数过多，已失效，请刷新后重新输入。"
+msgstr "認証コードの誤入力が多すぎます。無効になりました。更新して再入力してください。"
+
+#: opt/theme-options.php:2943
+msgid "使用主题提供的Github OAuth集成"
+msgstr "テーマ提供のGitHub OAuth連携を使用する"
+
+#: opt/theme-options.php:2951
+msgid "在Github App的General页获取，仅用于以App身份自检"
+msgstr "GitHub AppのGeneralページで取得します。App識別でのセルフチェックにのみ使用します"
+
+#: opt/theme-options.php:2959
+msgid "在Github App设置页获取，也用于App身份的JWT签发"
+msgstr "GitHub Appの設定ページで取得します。App識別でのJWT署名にも使用します"
+
+#: opt/theme-options.php:2967
+msgid "在Github App设置页生成客户端密钥后粘贴到这里"
+msgstr "GitHub Appの設定ページでクライアントシークレットを生成してここに貼り付けてください"
+
+#: opt/theme-options.php:2974
+msgid "Github App密钥"
+msgstr "GitHub Appシークレット"
+
+#: opt/theme-options.php:2975
+msgid "直接粘贴Github生成的私钥完整内容（含-----BEGIN RSA PRIVATE KEY-----头尾）"
+msgstr "GitHubで生成した秘密鍵の全文を貼り付けてください（-----BEGIN RSA PRIVATE KEY----- のヘッダーとフッターを含む）"
+
+#: opt/theme-options.php:2982
+msgid "保存选项后，可点击自检确认以上 Github 配置是否可用。"
+msgstr "オプション保存後、セルフチェックをクリックして上記のGitHub設定が有効か確認できます。"
+
+#: opt/theme-options.php:2834
+msgid "极验 Captcha ID"
+msgstr "GeeTest Captcha ID"
+
+#: opt/theme-options.php:2841
+msgid "极验 Captcha Key"
+msgstr "GeeTest Captcha Key"
+
+#: opt/theme-options.php:2835
+msgid "极验后台的验证 ID，会随页面下发到前端"
+msgstr "GeeTestコンソールの検証ID。ページと共にフロントエンドへ送信されます"
+
+#: opt/theme-options.php:2842
+msgid "仅用于服务端生成签名，不会下发到前端"
+msgstr "サーバー側での署名生成にのみ使用され、フロントエンドには送信されません"
+
+#: opt/theme-options.php:2849
+msgid "集成功能"
+msgstr "統合機能"
+
+#: opt/theme-options.php:2995
+msgid "国际化"
+msgstr "国際化"
+
+#: opt/theme-options.php:3002
+msgid "站点国际化"
+msgstr "サイトの国際化"
+
+#: opt/theme-options.php:3003
+msgid "开启后，主题将为站点提供能力范围内的多语言支持"
+msgstr "有効にすると、テーマがサイトに可能な範囲で多言語対応を提供します"
+
+#: opt/theme-options.php:3011
+msgid "代号是全站统一标识（设置项、语言标记、术语别名）；默认语言跟随「设置 → 常规 → 站点语言」。"
+msgstr "コードはサイト全体で統一された識別子（設定項目・言語タグ・用語エイリアス）です。既定の言語は「設定 → 一般 → サイトの言語」に従います。"
+
+#: opt/theme-options.php:3024
+msgid "默认语言"
+msgstr "既定の言語"
+
+#: opt/theme-options.php:3025
+msgid "留空即跟随站点语言；只有站点语言不在启用列表里时才需要指定。"
+msgstr "空欄にするとサイトの言語に従います。サイトの言語が有効リストにない場合のみ指定が必要です。"
+
+#: opt/theme-options.php:3038
+msgid "译文时效提示"
+msgstr "翻訳の鮮度通知"
+
+#: opt/theme-options.php:3039
+msgid "开启后，原文改动会让其余语言的译文标记为待同步，并在前台提示读者该页可能已过期"
+msgstr "有効にすると、原文の変更により他言語の翻訳が「同期待ち」としてマークされ、フロントエンドで読者にページが古い可能性があることが通知されます"
+
+#: opt/theme-options.php:3047
+msgid "自定义内容翻译"
+msgstr "カスタムコンテンツの翻訳"
+
+#: opt/theme-options.php:3048
+msgid "以原文为键、语言代号为子键的 JSON。非主题自带文本会在首次渲染后自动收录，非默认语言的条目填上译文即可生效。"
+msgstr ""
+"原文をキー、言語コードをサブキーとするJSONです。テーマ同梱以外のテキストは初回レンダリング後に自動収集され、既定言語以外の項目に訳文を入れると有効に"
+"なります。"
+
+#: opt/theme-options.php:73
+msgid "使用主题提供的llms.txt"
+msgstr "テーマ提供のllms.txtを使用する"
+
+#: opt/theme-options.php:80
+msgid "llms.txt 文章列表来源"
+msgstr "llms.txt 記事リストのソース"
+
+#: opt/theme-options.php:81
+msgid "决定 llms.txt 中“文章”部分的内容"
+msgstr "llms.txt の「記事」セクションの内容を決定します"
+
+#: opt/theme-options.php:84
+msgid "按最新"
+msgstr "最新順"
+
+#: opt/theme-options.php:85
+msgid "按浏览量"
+msgstr "表示回数順"
+
+#: opt/theme-options.php:86
+msgid "站长自定义"
+msgstr "サイト管理者定義"
+
+#: opt/theme-options.php:94
+msgid "llms.txt 文章条数上限"
+msgstr "llms.txt 記事数の上限"
+
+#: opt/theme-options.php:95
+msgid "文件需要小到能进模型上下文，超出部分不会被列出"
+msgstr "ファイルはモデルのコンテキストに収まる大きさである必要があり、超過分はリストされません"
+
+#: opt/theme-options.php:103
+msgid "llms.txt 自定义文章"
+msgstr "llms.txt カスタム記事"
+
+#: opt/theme-options.php:104
+msgid "按这里的顺序输出，失效或加密的文章会被忽略"
+msgstr "ここでの順序で出力します。無効または保護された記事は無視されます"
+
+#: inc/functions/llms/llms-txt.php:286
+msgid "站点地图"
+msgstr "サイトマップ"
+
+#: inc/functions/llms/llms-txt.php:278
+msgid "RSS 订阅"
+msgstr "RSSフィード"
+
+#: inc/functions/llms/llms-txt.php:86
+msgid "站点语言：%s"
+msgstr "サイトの言語：%s"
+
+#: inc/functions/llms/llms-txt.php:91
+msgid "「文章」一节由站长指定。"
+msgstr "「記事」セクションはサイト管理者が指定します。"
+
+#: inc/functions/llms/llms-txt.php:94
+msgid "「文章」一节最多列出 %d 篇，按%s排列；页面、分类、标签为全量。"
+msgstr "「記事」セクションは最大 %d 件を %s 順で表示します。ページ・カテゴリー・タグは全件です。"
+
+#: inc/functions/llms/llms-txt.php:96
+msgid "发布时间倒序"
+msgstr "公開日（新しい順）"
+
+#: inc/functions/llms/llms-txt.php:87
+msgid "链接结尾补上 .md（首页是 /index.md）或加 ?md 查询参数即可只取该页内容：文章页返回正文，列表页返回文章列表。"
+msgstr ""
+"リンクの末尾に .md を付ける（ホームは /index.md）か、?md"
+" クエリパラメータを追加するとそのページだけを取得できます。記事ページは本文、一覧ページは記事リストを返します。"
+
+#: opt/theme-options.php:320, opt/customizer/init.php:269
+msgid "站点布局"
+msgstr "サイトレイアウト"
+
+#: opt/customizer/init.php:278
+msgid "内容布局"
+msgstr "コンテンツレイアウト"
+
+#: opt/customizer/init.php:279
+msgid "需要编辑侧边栏可以前往「外观-小工具」"
+msgstr "サイドバーの編集は「外観 → ウィジェット」から行えます"
+
+#: opt/theme-options.php:329, opt/customizer/init.php:282
+msgid "单栏"
+msgstr "1カラム"
+
+#: opt/theme-options.php:330, opt/customizer/init.php:283
+msgid "双栏"
+msgstr "2カラム"
+
+#: opt/theme-options.php:331, opt/customizer/init.php:284
+msgid "三栏"
+msgstr "3カラム"
+
+#: opt/customizer/init.php:291
+msgid "第一栏内容位置"
+msgstr "最初のカラムの位置"
+
+#: opt/theme-options.php:340, opt/customizer/init.php:292
+msgid "决定双栏时侧栏的位置，也决定三栏时另一栏的位置"
+msgstr "2カラム時のサイドバーの位置、3カラム時のもう1つのカラムの位置を決定します"
+
+#: opt/theme-options.php:342, opt/customizer/init.php:295
+msgid "左侧"
+msgstr "左"
+
+#: opt/theme-options.php:343, opt/customizer/init.php:296
+msgid "右侧"
+msgstr "右"
+
+#: opt/customizer/init.php:303
+msgid "正文宽度"
+msgstr "本文幅"
+
+#: opt/theme-options.php:352, opt/customizer/init.php:304
+msgid "正文内容的最大宽度，屏幕放不下时先压缩正文"
+msgstr "本文の最大幅。画面に収まらない場合は本文が先に圧縮されます"
+
+#: opt/customizer/init.php:320
+msgid "侧栏宽度"
+msgstr "サイドバー幅"
+
+#: opt/theme-options.php:364, opt/customizer/init.php:321
+msgid "侧栏的最大宽度，空间不足时可收缩到 180px"
+msgstr "サイドバーの最大幅。空きが不足する場合は 180px まで縮小できます"
+
+#: opt/theme-options.php:375, opt/customizer/init.php:337
+msgid "侧边栏组件背景"
+msgstr "サイドバーウィジェットの背景"
+
+#: opt/theme-options.php:382, opt/customizer/init.php:344
+msgid "侧边栏项目圆角"
+msgstr "サイドバー項目の角丸"
+
+#: opt/theme-options.php:391
+msgid "区块化页面模板"
+msgstr "ブロック化ページテンプレート"
+
+#: opt/theme-options.php:392
+msgid "启用后相关页面外观样式与功能可能不再受主题设置项控制，其排版请自行前往外观——设计自行编辑"
+msgstr "有効にすると、該当ページの外観や機能がテーマ設定の制御を受けなくなる場合があります。レイアウトは「外観 → エディター」で編集してください"
+
+#: opt/theme-options.php:405
+msgid "首页区块化"
+msgstr "ホームページをブロック化"
+
+#: opt/theme-options.php:427
+msgid "分类页区块化"
+msgstr "アーカイブページをブロック化"
+
+#: opt/theme-options.php:455
+msgid "文章页区块化"
+msgstr "投稿ページをブロック化"
+
+#: opt/theme-options.php:456
+msgid "如果你需要使用主题经典的sakura样式目录，请在上方将内容布局设置为单栏，且不要在文章页设置右侧边栏（这不影响你设计多栏布局）"
+msgstr ""
+"テーマのクラシックなsakuraスタイルの目次を使う場合は、上でコンテンツレイアウトを1カラムにし、投稿ページで右サイドバーを無効にしてください（カスタ"
+"ムの複数カラムレイアウトには影響しません）"
+
+#: opt/theme-options.php:398, opt/customizer/init.php:365
+msgid "布局区块化"
+msgstr "ブロック化レイアウト"
+
+#: opt/theme-options.php:478, opt/customizer/init.php:429
+msgid "404页区块化"
+msgstr "404ページをブロック化"
+
+#: opt/customizer/init.php:373
+msgid "首页区块化（布局）"
+msgstr "ホームページをブロック化（レイアウト）"
+
+#: opt/customizer/init.php:381
+msgid "首页区块化（内容）"
+msgstr "ホームページをブロック化（コンテンツ）"
+
+#: opt/customizer/init.php:389
+msgid "分类页区块化（布局）"
+msgstr "アーカイブページをブロック化（レイアウト）"
+
+#: opt/customizer/init.php:397
+msgid "分类页区块化（页头）"
+msgstr "アーカイブページをブロック化（ヘッダー）"
+
+#: opt/customizer/init.php:405
+msgid "分类页区块化（内容）"
+msgstr "アーカイブページをブロック化（コンテンツ）"
+
+#: opt/customizer/init.php:413
+msgid "文章页区块化（布局）"
+msgstr "投稿ページをブロック化（レイアウト）"
+
+#: opt/customizer/init.php:421
+msgid "文章页区块化（页头）"
+msgstr "投稿ページをブロック化（ヘッダー）"
+
+#: opt/customizer/init.php:422
+msgid "需要使用主题经典的 sakura 样式目录时，请在上方把内容布局设为单栏，且不要在文章页设置右侧边栏（不影响自定义多栏布局）"
+msgstr ""
+"テーマのクラシックなsakuraスタイルの目次を使う場合は、上でコンテンツレイアウトを1カラムにし、投稿ページで右サイドバーを無効にしてください（カスタ"
+"ムの複数カラムレイアウトには影響しません）"
+
+#: opt/customizer/init.php:518
+msgid "导航栏样式"
+msgstr "ナビゲーションバーのスタイル"
+
+#: opt/theme-options.php:657, opt/customizer/init.php:637
+msgid "导航栏选项保持高亮"
+msgstr "ナビゲーション項目のハイライト保持"
+
+#: opt/theme-options.php:658, opt/customizer/init.php:638
+msgid "当前页即为导航栏选项目标页面时，选项将会保持高亮状态"
+msgstr "現在のページがナビゲーション項目の対象ページの場合、その項目はハイライトのままになります"
+
+#: opt/theme-options.php:857, opt/customizer/init.php:878
+msgid "页尾样式"
+msgstr "フッタースタイル"
+
+msgid "选择自定义后，前往后台「外观 → 设计 → 区块样板」编排页脚，同时下方部分选项将不再适用"
+msgstr "カスタムを選択した後、ダッシュボードの「外観 → エディター → パターン」でフッターを編成してください。以下の一部のオプションは適用されなくなります"
+
+#: opt/theme-options.php:858
+msgid "选择自定义后，前往后台「外观 → 设计 → 区块样板 → 所有模板组件」编排页脚，同时下方部分选项将不再适用"
+msgstr ""
+"カスタムを選択した後、ダッシュボードの「外観 → エディター → パターン →"
+" すべてのテンプレートパーツ」でフッターを編成してください。以下の一部のオプションは適用されなくなります"
+
+#: opt/customizer/init.php:1397
+msgid "选择自定义后内置封面信息栏会失效，请前往「外观 → 设计」编辑自定义版面"
+msgstr "カスタムを選択すると内蔵のカバー情報バーが無効になります。「外観 → エディター」でカスタムレイアウトを編集してください"
+
+#: opt/theme-options.php:1284
+msgid "选择自定义后内置封面信息栏会失效，请前往后台的“外观——设计”中编辑自定义版面"
+msgstr "カスタムを選択すると内蔵のカバー情報バーが無効になります。ダッシュボードの「外観 → エディター」でカスタムレイアウトを編集してください"
+
+#: opt/theme-options.php:860, opt/customizer/init.php:882
+msgid "sakura经典样式"
+msgstr "sakuraクラシックスタイル"
+
+#: opt/theme-options.php:861, opt/customizer/init.php:883
+msgid "iro浮动样式"
+msgstr "iroフローティングスタイル"
+
+#: opt/theme-options.php:870, opt/customizer/init.php:891
+msgid "页尾内容布局"
+msgstr "フッターコンテンツレイアウト"
+
+#: opt/theme-options.php:873, opt/customizer/init.php:894
+msgid "居中"
+msgstr "中央寄せ"
+
+#: opt/theme-options.php:874, opt/customizer/init.php:895
+msgid "两列"
+msgstr "2列"
+
+#: opt/theme-options.php:897
+msgid "版权、备案号等页脚文案"
+msgstr "著作権や届出番号などのフッター文言"
+
+#: opt/theme-options.php:905
+msgid "统计代码、脚本与样式等不可见代码，请确保它们安全。"
+msgstr "統計コード・スクリプト・スタイルなどの不可視コードです。安全であることを確認してください。"
+
+#: opt/theme-options.php:1283, opt/customizer/init.php:1396
+msgid "封面样式"
+msgstr "カバーのスタイル"
+
+#: opt/theme-options.php:1485, opt/customizer/init.php:1742
+msgid "封面随机图API"
+msgstr "カバーのランダム画像API"
+
+#: opt/theme-options.php:1488, opt/customizer/init.php:1746
+msgid "主题内建"
+msgstr "テーマ内蔵"
+
+#: opt/theme-options.php:1497, opt/customizer/init.php:1760
+msgid "桌面端封面图片地址"
+msgstr "デスクトップ向けカバー画像のアドレス"
+
+#: opt/customizer/init.php:1776
+msgid "填写图片地址或者随机图API，未填写则使用与桌面端图片相同的配置"
+msgstr "画像URLまたはランダム画像APIを入力します。空欄の場合はデスクトップと同じ設定が使われます"
+
+#: opt/theme-options.php:3163
+msgid "内建随机图API图片目录"
+msgstr "内蔵ランダム画像APIのディレクトリ"
+
+#: opt/theme-options.php:3164
+msgid "主题内建随机图API的图片存储目录"
+msgstr "テーマ内蔵ランダム画像APIの画像保存ディレクトリ"
+
+#: opt/theme-options.php:1611
+msgid "首页波浪"
+msgstr "ホームページの波"
+
+#: opt/customizer/init.php:1829
+msgid "<p>首页波浪</p>"
+msgstr "<p>ホームページの波</p>"
+
+#: opt/theme-options.php:1617, opt/customizer/init.php:1835
+msgid "波浪开关"
+msgstr "波のスイッチ"
+
+#: opt/theme-options.php:1624, opt/customizer/init.php:1842
+msgid "波浪定位目标"
+msgstr "波の位置ターゲット"
+
+#: opt/theme-options.php:1626, opt/customizer/init.php:1845
+msgid "封面"
+msgstr "カバー"
+
+#: opt/theme-options.php:1627, opt/customizer/init.php:1846
+msgid "窗口"
+msgstr "ウィンドウ"
+
+#: opt/theme-options.php:1635, opt/customizer/init.php:1853
+msgid "浅色模式波浪"
+msgstr "ライトモードの波"
+
+#: opt/theme-options.php:1647, opt/customizer/init.php:1865
+msgid "深色模式波浪"
+msgstr "ダークモードの波"
+
+#: opt/theme-options.php:1637, opt/theme-options.php:1649, opt/customizer/init.php:1856
+msgid "白色"
+msgstr "白"
+
+#: opt/theme-options.php:1638, opt/theme-options.php:1650, opt/customizer/init.php:1857
+msgid "水"
+msgstr "水"
+
+#: opt/theme-options.php:1639, opt/theme-options.php:1651, opt/customizer/init.php:1858
+msgid "星光"
+msgstr "星光"
+
+#: opt/theme-options.php:1659, opt/customizer/init.php:1877
+msgid "波浪浮动挂件"
+msgstr "波に浮遊するウィジェット"
+
+#: opt/theme-options.php:1660, opt/customizer/init.php:1878
+msgid "在波浪上漂浮的可互动挂件，每行一张图；未选择图像的行会被忽略"
+msgstr "波の上に浮かぶインタラクティブなウィジェット。1行に1枚の画像。画像未選択の行は無視されます"
+
+#: opt/customizer/init.php:1882
+msgid "挂件"
+msgstr "ウィジェット"
+
+#: opt/customizer/init.php:1884
+msgid "添加挂件"
+msgstr "ウィジェットを追加"
+
+#: opt/theme-options.php:1665, opt/customizer/init.php:1888
+msgid "图像链接"
+msgstr "画像URL"
+
+#: opt/theme-options.php:1942, opt/theme-options.php:2068, opt/customizer/init.php:2070
+msgid "字数"
+msgstr "文字数"
+
+#: opt/theme-options.php:1943, opt/theme-options.php:2069, opt/customizer/init.php:2071
+msgid "阅读时间"
+msgstr "読了時間"
+
+#: opt/theme-options.php:2070, opt/customizer/init.php:2192
+msgid "发布时间"
+msgstr "公開日"
+
+#: opt/theme-options.php:2071, opt/customizer/init.php:2193
+msgid "最后更新时间"
+msgstr "最終更新日"
+
+#: opt/theme-options.php:2072, opt/customizer/init.php:2194
+msgid "编辑链接（仅管理员显示）"
+msgstr "編集リンク（管理者のみ表示）"
+
+#: opt/customizer/init.php:2183
+msgid "文章头部显示信息"
+msgstr "投稿ヘッダー表示情報"
+
+#: opt/theme-options.php:2118, opt/customizer/init.php:2217
+msgid "文章排版样式"
+msgstr "投稿のレイアウトスタイル"
+
+#: opt/theme-options.php:1954, opt/customizer/init.php:2081
+msgid "始终且使用内建API"
+msgstr "常に内蔵APIを使用"
+
+#: opt/customizer/init.php:111
+msgid "文章页展示的颜色将取自文章特色图片"
+msgstr "投稿ページの表示色は投稿のアイキャッチ画像から取得されます"
+
+#: opt/customizer/init.php:103
+msgid "关闭后使用下方配置的主题配色"
+msgstr "無効にすると、以下で設定したテーマの配色を使用"
+
+#: opt/customizer/init.php:995
+msgid "<p>播放器</p>"
+msgstr "<p>音楽プレイヤー</p>"
+
+#: opt/customizer/init.php:1002
+msgid "开启后页脚出现悬浮播放器，歌单由服务端解析后交给前端，非同源音频、封面与歌词会经服务端代理以避免跨域被拦截"
+msgstr ""
+"有効にするとフッターにフローティングプレイヤーが表示されます。プレイリストはサーバー側で解析され、オリジンが異なる音声・カバー・歌詞はCORS回避のため"
+"サーバー経由でプロキシされます"
+
+#: opt/customizer/init.php:1030
+msgid "播放 VIP 歌曲时需要填写账号 Cookie，留空则仅能解析普通歌曲"
+msgstr "VIP楽曲の再生にはアカウントのCookieが必要です。空欄の場合は通常楽曲のみ解析できます"
+
+#: opt/customizer/init.php:1044
+msgid ""
+"返回歌单 JSON 的接口地址，支持 {data:[...]}、{songs:[...]} 或直接数组，字段兼容"
+" name/title、artist/author、url/src、cover/pic、lrc/lyric"
+msgstr ""
+"プレイリストJSONを返すAPIエンドポイント。{data:[...]}、{songs:[...]}または直接配列に対応し、フィールドは"
+" name/title、artist/author、url/src、cover/pic、lrc/lyric に互換"
+
+#: opt/customizer/init.php:1135
+msgid "如 mp3、flac，留空则按扩展名判断"
+msgstr "例：mp3、flac。空欄の場合は拡張子で判定"
+
+#: opt/customizer/init.php:1104
+msgid "手动维护歌曲列表，音频地址为必填"
+msgstr "楽曲リストを手動で管理します。音声URLは必須"
+
+#: opt/customizer/init.php:1108
+msgid "歌曲"
+msgstr "楽曲"
+
+#: opt/customizer/init.php:1058
+msgid "自动收录上传目录中所有带封面的音乐，结果带缓存"
+msgstr "アップロードディレクトリ内のカバー付き楽曲を自動収集します。結果はキャッシュされます"
+
+#: opt/theme-options.php:2344, opt/customizer/init.php:2435
+msgid "评论区评论IP地址"
+msgstr "コメント欄のIPアドレス"
+
+#: opt/customizer/init.php:2436
+msgid "开启后评论区域会显示该条评论的 IP 归属地区"
+msgstr "有効にすると、コメント欄に各コメントのIP地域が表示されます"
+
+#: opt/theme-options.php:2345
+msgid "开启之后页面评论区域将显示用户的IP对应地区地址"
+msgstr "有効にすると、コメント欄に投稿者のIPに対応する地域が表示されます"
+
+#: opt/theme-options.php:2352
+msgid "可用IP查询API"
+msgstr "利用可能なIP検索API"
+
+#: opt/theme-options.php:2353
+msgid "确认你的服务器能连接到以上API接口"
+msgstr "サーバーが上記のAPIに接続できることを確認してください"
+
+#: opt/customizer/init.php:2458
+msgid "开启后由主题发送评论回复通知，用户可在评论区选择是否接收；关闭后主题不介入，仅保留 WordPress 默认通知"
+msgstr ""
+"有効にすると、テーマがコメント返信通知を送信し、ユーザーはコメント欄で受信を選択できます。無効にするとテーマは関与せず、WordPress"
+" 既定の通知のみが残ります"
+
+#: opt/theme-options.php:3177
+msgid "全站图像优化"
+msgstr "サイト全体の画像最適化"
+
+#: opt/theme-options.php:3178
+msgid "将源站所有图片优化至avif/webp，你的原图不会丢失"
+msgstr "元サイトの全画像をavif/webpに最適化します。元画像は失われません"
+
+#: opt/theme-options.php:3185
+msgid "优化图像质量"
+msgstr "画像最適化の品質"
+
+#: opt/theme-options.php:3204
+msgid "调整优化质量会按新参数重新生成缓存，旧缓存文件会在七天后被自动回收，也可点击下方链接立即清理。"
+msgstr "品質を変更すると新しいパラメータでキャッシュを再生成します。古いキャッシュは7日後に自動回収されます。下のリンクから即時クリアもできます。"
+
+#: opt/theme-options.php:3214
+msgid "弱网优化"
+msgstr "弱網絡最適化"
+
+#: opt/theme-options.php:3215
+msgid "开启后主题前后端将嗅探弱网特征，如果命中将削减图片/字体等资源"
+msgstr "有効にすると、テーマのフロント・バックエンドが弱網絡の兆候を検出し、該当時に画像・フォントなどのリソースを削減します"
+
+#: opt/theme-options.php:3222
+msgid "随机图 API 策略"
+msgstr "ランダム画像APIの戦略"
+
+#: opt/theme-options.php:3223
+msgid ""
+"决定封面随机图是否需要在服务端预先解析出真实图片地址。跳转型接口（如返回 302"
+" 重定向）会让浏览器多一次往返才能开始下载图片，选「跳转」可在弱网优化生效时省掉这次往返；接口直接返回图片本体或地址时选「直出」。"
+msgstr ""
+"カバーのランダム画像APIをサーバー側で事前解決するかどうかを決定します。リダイレクト型（302を返す）エンドポイントは、画像ダウンロード開始までにブラ"
+"ウザーが余分なラウンドトリップを要します。弱網絡最適化有効時は「リダイレクト」を選ぶとこの往復を省けます。エンドポイントが画像本体やアドレスを直接返す場"
+"合は「直接」を選んでください。"
+
+#: opt/theme-options.php:3225
+msgid "跳转（302）"
+msgstr "リダイレクト（302）"
+
+#: opt/theme-options.php:3226
+msgid "直出"
+msgstr "直接"
+
+#: opt/theme-options.php:2729
+msgid "登录页面背景图"
+msgstr "ログインページの背景画像"
+
+#: opt/theme-options.php:2732
+msgid "跟随封面"
+msgstr "カバーに従う"
+
+#: opt/theme-options.php:2741
+msgid "登录页自定义背景图"
+msgstr "ログインページのカスタム背景"
+
+#: opt/customizer/init.php:879
+msgid "选择自定义后，前往「外观 → 设计 → 区块样板」编排页脚，同时下方部分选项将不再适用"
+msgstr "カスタムを選択した後、ダッシュボードの「外観 → エディター → パターン」でフッターを編成してください。以下の一部のオプションは適用されなくなります"
+
+#: opt/theme-options.php:139
+msgid "提供一些关于网站内容的描述，控制在300字以内"
+msgstr "サイト内容の説明です。300字以内で入力してください"
+
+#: opt/theme-options.php:145
+msgid "禁止页面被外站嵌入"
+msgstr "他サイトによるページの埋め込みを禁止"
+
+#: opt/theme-options.php:146
+msgid "开启后将禁止外站嵌入本站页面"
+msgstr "有効にすると、他サイトがこのサイトのページを埋め込めなくなります"
+
+#: opt/theme-options.php:153
+msgid "禁止被跳转提及"
+msgstr "外部リンク時のリファラ送信を禁止"
+
+#: opt/theme-options.php:154
+msgid "开启后用户跳转外部链接时浏览器将不会提及本站"
+msgstr "有効にすると、外部リンクへジャンプする際にブラウザーがこのサイトを通知しなくなります"
+
+#: inc/theme_init/support.php:13
+msgid "侧栏"
+msgstr "サイドバー"
+
+#: inc/theme_init/support.php:150
+msgid "Sakurairo侧边栏一"
+msgstr "Sakurairoサイドバー1"
+
+#: inc/theme_init/support.php:160
+msgid "Sakurairo侧边栏二"
+msgstr "Sakurairoサイドバー2"
+
+#: inc/theme_init/support.php:152
+msgid "需启用至少双栏布局来使用它"
+msgstr "使用するには2カラム以上のレイアウトが必要です"
+
+#: inc/theme_init/support.php:162
+msgid "需启用三栏布局来使用它"
+msgstr "使用するには3カラムのレイアウトが必要です"
+
+#: opt/theme-options.php:327
+msgid "你可以前往<a href=\"/wp-admin/widgets.php\"> 此处 </a>编辑侧边栏"
+msgstr "<a href=\"/wp-admin/widgets.php\"> こちら </a>からサイドバーを編集できます"
+
+#: opt/theme-options.php:484
+msgid "其他"
+msgstr "その他"
+
+#: opt/theme-options.php:1286
+msgid "Sakura"
+msgstr "Sakura"
+
+#: inc/functions/content/post_words.php:55
+msgid "小于一分钟"
+msgstr "1分未満"
+
+
 #~| msgid "Steam Cache"
 #~ msgid "Steam China"
 #~ msgstr "Steam キャッシュ"

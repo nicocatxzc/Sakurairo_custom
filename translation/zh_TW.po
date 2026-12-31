@@ -3295,7 +3295,1026 @@ msgstr ""
 "package/gh/mirai-mamori/Sakurairo/badge\"  alt=\"主題 CDN 資源訪問量\" "
 "style=\"border-radius: 3px;\" />"
 
-#, fuzzy
+#: frontend/components/page/default.php:18
+msgid "你访问的页面可能已被删除，或者链接有误。"
+msgstr "你造訪的頁面可能已被刪除，或者連結有誤。"
+
+#: index.php:23
+msgid "评论已关闭"
+msgstr "留言已關閉"
+
+#: frontend/components/page/shuoshuo.php:14
+msgid "共 %s 条说说"
+msgstr "共 %s 條說說"
+
+#: frontend/components/page/shuoshuo.php:10
+msgid "记录此刻"
+msgstr "記錄此刻"
+
+#: frontend/components/shuoshuo/card.php:58
+msgid "查看这条说说"
+msgstr "查看這條說說"
+
+#: frontend/components/shuoshuo/card.php:73
+msgid "说说评论"
+msgstr "說說留言"
+
+#: frontend/components/shuoshuo/card.php:78
+msgid "查看及发表评论"
+msgstr "查看及發表留言"
+
+#: frontend/components/shuoshuo/card.php:55
+msgid "评论"
+msgstr "留言"
+
+#: inc/functions/i18n/admin.php:230
+msgid "原文重新发布后，其余语言版本会在前台挂出「译文可能已过期」的提示；把译文核对一遍并重新发布即视为已对齐。"
+msgstr "原文重新發布後，其餘語言版本會在前台掛出「譯文可能已過期」的提示；把譯文核對一遍並重新發布即視為已對齊。"
+
+#: opt/theme-options.php:1183
+msgid ""
+"开启 PJAX 后，页脚中的自定义内容在页面导航后不会重载。可以在这里指定每次导航都需要重新加载的 JavaScript"
+" 与样式表资源路径，一行一个。页面加载成功后，这些资源会被重新加载一次。"
+msgstr ""
+"開啟 PJAX 後，頁尾中的自訂內容在頁面導航後不會重載。可以在這裡指定每次導航都需要重新載入的 JavaScript"
+" 與樣式表資源路徑，一行一個。頁面載入成功後，這些資源會被重新載入一次。"
+
+#: opt/customizer/init.php:359
+msgid "<p>区块化页面模板</p><p>启用后相关页面的外观与功能可能不再受主题设置项控制，其排版请前往「外观 → 设计」自行编辑</p>"
+msgstr "<p>區塊化頁面模板</p><p>啟用後相關頁面的外觀與功能可能不再受主題設定項控制，其排版請前往「外觀 → 設計」自行編輯</p>"
+
+#: frontend/components/navbar/lang_switcher.php:11
+msgid "切换语言"
+msgstr "切換語言"
+
+#: frontend/components/block/widgets/menu.php:22
+msgid "展开子菜单"
+msgstr "展開子選單"
+
+#: frontend/components/block/widgets/author.php:60, inc/functions/llms/llms-txt.php:62
+msgid "标签"
+msgstr "標籤"
+
+#: frontend/components/comment/ua.php:22
+msgid "来自："
+msgstr "來自："
+
+#: frontend/components/post/translation_notice.php:24
+msgid "本页尚未翻译，以下内容为原文。"
+msgstr "本頁尚未翻譯，以下內容為原文。"
+
+#: frontend/components/post/translation_notice.php:26
+msgid "查看原文页面"
+msgstr "查看原文頁面"
+
+#: frontend/components/post/translation_notice.php:18
+msgid "查看最新原文"
+msgstr "查看最新原文"
+
+#: frontend/components/post/translation_notice.php:13
+msgid "原文已于 %s 更新，本页译文可能与之存在差异。"
+msgstr "原文已於 %s 更新，本頁譯文可能與之存在差異。"
+
+#: inc/functions/i18n/admin.php:128
+msgid "多语言"
+msgstr "多語言"
+
+#: inc/functions/i18n/admin.php:21
+msgid "无版本"
+msgstr "無版本"
+
+#: inc/functions/i18n/admin.php:30
+msgid "待同步"
+msgstr "待同步"
+
+#: inc/functions/i18n/admin.php:33, inc/functions/i18n/admin.php:359
+msgid "未翻译"
+msgstr "未翻譯"
+
+#: inc/functions/i18n/admin.php:33
+msgid "已发布"
+msgstr "已發布"
+
+#: inc/functions/i18n/admin.php:36
+msgid "草稿 / 待审"
+msgstr "草稿 / 待審"
+
+#: inc/functions/i18n/admin.php:136
+msgid "保存后自动建立语言关联。"
+msgstr "儲存後自動建立語言關聯。"
+
+#: inc/functions/i18n/admin.php:139
+msgid "关联标识"
+msgstr "關聯標識"
+
+#: inc/functions/i18n/admin.php:165
+msgid "同步原文的属性"
+msgstr "同步原文的屬性"
+
+#: inc/functions/i18n/admin.php:169
+msgid "把原文的分类、标签与特色图片等属性覆盖到本组的其它语言版本。"
+msgstr "把原文的分類、標籤與特色圖片等屬性覆蓋到本群組的其它語言版本。"
+
+#: inc/functions/i18n/admin.php:182
+msgid "用编辑器里的 AI 区块翻译时，目标语言选「%s」。"
+msgstr "用編輯器裡的 AI 區塊翻譯時，目標語言選「%s」。"
+
+#: inc/functions/i18n/admin.php:218
+msgid "打开原文"
+msgstr "開啟原文"
+
+#: inc/functions/i18n/admin.php:221
+msgid "查看原文前台页面"
+msgstr "查看原文前台頁面"
+
+#: inc/functions/i18n/admin.php:203
+msgid "原文最后改动于 %1$s，本页译文对齐的是 %2$s 那一版。"
+msgstr "原文最後改動於 %1$s，本頁譯文對齊的是 %2$s 那一版。"
+
+#: inc/functions/i18n/admin.php:211
+msgid "译文已对齐原文 %s 那一版。"
+msgstr "譯文已對齊原文 %s 那一版。"
+
+#: inc/functions/i18n/admin.php:207
+msgid "译文已落后，前台会提示读者。"
+msgstr "譯文已落後，前台會提示讀者。"
+
+#: inc/functions/i18n/admin.php:253
+msgid "没有权限同步这篇内容的语言版本。"
+msgstr "沒有權限同步這篇內容的語言版本。"
+
+#: inc/functions/i18n/admin.php:275
+msgid "已把原文的属性同步到 %d 个语言版本。"
+msgstr "已把原文的屬性同步到 %d 個語言版本。"
+
+#: inc/functions/i18n/admin.php:389
+msgid "按语言筛选"
+msgstr "按語言篩選"
+
+#: inc/functions/i18n/admin.php:391
+msgid "全部语言"
+msgstr "全部語言"
+
+#: inc/functions/i18n/admin.php:338, inc/functions/i18n/taxonomy.php:107, inc/functions/i18n/taxonomy.php:108
+msgid "语言"
+msgstr "語言"
+
+#: inc/functions/i18n/taxonomy.php:110
+msgid "编辑语言"
+msgstr "編輯語言"
+
+#: inc/functions/i18n/taxonomy.php:109
+msgid "所有语言"
+msgstr "所有語言"
+
+#: inc/functions/i18n/admin.php:355
+msgid "未标记"
+msgstr "未標記"
+
+#: inc/functions/i18n/admin.php:368
+msgid "保存后建立关联"
+msgstr "儲存後建立關聯"
+
+#: opt/theme-options.php:2029, opt/customizer/init.php:2164
+msgid "说说卡片底部显示快捷选项"
+msgstr "說說卡片底部顯示快捷選項"
+
+#: opt/customizer/init.php:2165
+msgid "关闭后说说卡片底部不再显示评论按钮与跳转链接"
+msgstr "關閉後說說卡片底部不再顯示留言按鈕與跳轉連結"
+
+#: opt/theme-options.php:1253
+msgid "自动整理"
+msgstr "自動整理"
+
+#: opt/theme-options.php:1254
+msgid "将新增说说自动追加到对应名称的分类中，匹配对应名称的category，为空或无匹配则不启用"
+msgstr "將新增說說自動追加到對應名稱的分類中，匹配對應名稱的category，為空或無匹配則不啟用"
+
+#: inc/api/github_oa.php:33
+msgid "Github OAuth 未启用。"
+msgstr "GitHub OAuth 未啟用。"
+
+#: inc/api/github_oa.php:39
+msgid "请先登录后再绑定 Github 账号。"
+msgstr "請先登入後再綁定 Github 帳號。"
+
+#: inc/functions/custom/github_oa.php:273
+msgid "站点未开放注册。"
+msgstr "站點未開放註冊。"
+
+#: inc/functions/custom/github_oa.php:277, inc/functions/custom/github_oa.php:504
+msgid "Github 未提供已验证邮箱，无法创建新账号。"
+msgstr "Github 未提供已驗證信箱，無法建立新帳號。"
+
+#: inc/functions/custom/github_oa.php:318, inc/functions/custom/github_oa.php:503
+msgid "该 Github 账号已绑定到其他用户。"
+msgstr "該 Github 帳號已綁定到其他使用者。"
+
+#: inc/functions/custom/github_oa.php:187
+msgid "换取 Github 访问令牌失败。"
+msgstr "換取 Github 存取權杖失敗。"
+
+#: inc/functions/custom/github_oa.php:142
+msgid "Github 返回了无法解析的响应。"
+msgstr "Github 回傳了無法解析的回應。"
+
+#: inc/functions/custom/github_oa.php:211
+msgid "Github 未返回用户身份信息。"
+msgstr "Github 未回傳使用者身分資訊。"
+
+#: inc/functions/custom/github_oa.php:154
+msgid "Github 接口返回 HTTP %1$d：%2$s"
+msgstr "Github 介面回傳 HTTP %1$d：%2$s"
+
+#: inc/functions/custom/github_oa.php:352
+msgid "服务器未启用 openssl 扩展。"
+msgstr "伺服器未啟用 openssl 擴充。"
+
+#: inc/functions/custom/github_oa.php:359
+msgid "Github App 私钥无法解析。"
+msgstr "Github App 私鑰無法解析。"
+
+#: inc/functions/custom/github_oa.php:375
+msgid "Github App 私钥签名失败。"
+msgstr "Github App 私鑰簽署失敗。"
+
+#: inc/functions/custom/github_oa.php:420
+msgid "Client ID 或 Client Secret 未填写。"
+msgstr "Client ID 或 Client Secret 未填寫。"
+
+#: inc/functions/custom/github_oa.php:440
+msgid "Client ID 与 Client Secret 不匹配。"
+msgstr "Client ID 與 Client Secret 不匹配。"
+
+#: inc/functions/custom/github_oa.php:501
+msgid "换取 Github 访问令牌失败，请检查 Client ID 与 Client Secret。"
+msgstr "換取 Github 存取權杖失敗，請檢查 Client ID 與 Client Secret。"
+
+#: inc/functions/custom/github_oa.php:500
+msgid "授权会话已失效，请重新发起。"
+msgstr "授權會話已失效，請重新發起。"
+
+#: inc/functions/custom/github_oa.php:499
+msgid "你取消了 Github 授权。"
+msgstr "你取消了 Github 授權。"
+
+#: inc/functions/custom/github_oa.php:497
+msgid "已绑定 Github 账号。"
+msgstr "已綁定 Github 帳號。"
+
+#: inc/functions/custom/github_oa.php:498
+msgid "已解除 Github 账号绑定。"
+msgstr "已解除 Github 帳號綁定。"
+
+#: inc/functions/custom/github_oa.php:502
+msgid "读取 Github 用户信息失败。"
+msgstr "讀取 Github 使用者資訊失敗。"
+
+#: inc/functions/custom/github_oa.php:505
+msgid "Github 登录失败，请稍后重试。"
+msgstr "Github 登入失敗，請稍後重試。"
+
+#: inc/functions/custom/github_oa.php:506
+msgid "解除绑定失败，请重试。"
+msgstr "解除綁定失敗，請重試。"
+
+#: inc/functions/custom/github_oa.php:557
+msgid "使用 Github 登录"
+msgstr "使用 Github 登入"
+
+#: inc/functions/custom/github_oa.php:557
+msgid "使用 Github 注册"
+msgstr "使用 Github 註冊"
+
+#: inc/functions/custom/github_oa.php:577
+msgid "Github 账号"
+msgstr "Github 帳號"
+
+#: inc/functions/custom/github_oa.php:584
+msgid "已绑定"
+msgstr "已綁定"
+
+#: inc/functions/custom/github_oa.php:586
+msgid "未绑定"
+msgstr "未綁定"
+
+#: inc/functions/custom/github_oa.php:582
+msgid "绑定 Github 账号"
+msgstr "綁定 Github 帳號"
+
+#: inc/functions/custom/github_oa.php:580
+msgid "解除绑定"
+msgstr "解除綁定"
+
+#: inc/functions/custom/github_oa.php:574
+msgid "Github OAuth"
+msgstr "Github OAuth"
+
+#: opt/theme-options.php:2985
+msgid "Github OAuth 自检"
+msgstr "Github OAuth 自檢"
+
+#: inc/functions/operator.php:118
+msgid "Github OAuth 自检结果"
+msgstr "Github OAuth 自檢結果"
+
+#: inc/functions/operator.php:122
+msgid "通过"
+msgstr "通過"
+
+#: inc/functions/operator.php:123
+msgid "失败"
+msgstr "失敗"
+
+#: inc/functions/custom/github_oa.php:483
+msgid "未填写"
+msgstr "未填寫"
+
+#: inc/functions/custom/github_oa.php:484
+msgid "与 Github 返回的 %s 不一致"
+msgstr "與 Github 回傳的 %s 不一致"
+
+#: inc/functions/custom/github_oa.php:480
+msgid "Client ID 比对（github_oa_client_id）"
+msgstr "Client ID 比對（github_oa_client_id）"
+
+#: inc/functions/custom/github_oa.php:467
+msgid "App 身份（github_oa_appid / github_oa_pem）"
+msgstr "App 身分（github_oa_appid / github_oa_pem）"
+
+#: inc/functions/custom/github_oa.php:472
+msgid "OAuth 凭证（github_oa_client_id / github_oa_client_secret）"
+msgstr "OAuth 憑證（github_oa_client_id / github_oa_client_secret）"
+
+#: inc/api/gallery.php:146
+msgid "图片目录不存在且无法创建，请检查 iro_gallery_path 设置与目录权限。"
+msgstr "圖片目錄不存在且無法建立，請檢查 iro_gallery_path 設定與目錄權限。"
+
+#: inc/api/gallery.php:180
+msgid "图片目录中没有可用的图片。"
+msgstr "圖片目錄中沒有可用的圖片。"
+
+#: inc/functions/custom/login.php:214
+msgid "请完成验证。"
+msgstr "請完成驗證。"
+
+#: inc/libs/Captcha.php:315
+msgid "验证码错误次数过多，已失效，请刷新后重新输入。"
+msgstr "驗證碼錯誤次數過多，已失效，請重新整理後重新輸入。"
+
+#: opt/theme-options.php:2943
+msgid "使用主题提供的Github OAuth集成"
+msgstr "使用主題提供的Github OAuth整合"
+
+#: opt/theme-options.php:2951
+msgid "在Github App的General页获取，仅用于以App身份自检"
+msgstr "在Github App的General頁取得，僅用於以App身分自檢"
+
+#: opt/theme-options.php:2959
+msgid "在Github App设置页获取，也用于App身份的JWT签发"
+msgstr "在Github App設定頁取得，也用於App身分的JWT簽發"
+
+#: opt/theme-options.php:2967
+msgid "在Github App设置页生成客户端密钥后粘贴到这里"
+msgstr "在Github App設定頁產生用戶端密鑰後貼到這裡"
+
+#: opt/theme-options.php:2974
+msgid "Github App密钥"
+msgstr "Github App 密鑰"
+
+#: opt/theme-options.php:2975
+msgid "直接粘贴Github生成的私钥完整内容（含-----BEGIN RSA PRIVATE KEY-----头尾）"
+msgstr "直接貼上Github產生的私鑰完整內容（含-----BEGIN RSA PRIVATE KEY-----頭尾）"
+
+#: opt/theme-options.php:2982
+msgid "保存选项后，可点击自检确认以上 Github 配置是否可用。"
+msgstr "儲存選項後，可點擊自檢確認以上 Github 設定是否可用。"
+
+#: opt/theme-options.php:2834
+msgid "极验 Captcha ID"
+msgstr "極驗 Captcha ID"
+
+#: opt/theme-options.php:2841
+msgid "极验 Captcha Key"
+msgstr "極驗 Captcha Key"
+
+#: opt/theme-options.php:2835
+msgid "极验后台的验证 ID，会随页面下发到前端"
+msgstr "極驗後台的驗證 ID，會隨頁面下發到前端"
+
+#: opt/theme-options.php:2842
+msgid "仅用于服务端生成签名，不会下发到前端"
+msgstr "僅用於伺服器產生簽名，不會下發到前端"
+
+#: opt/theme-options.php:2849
+msgid "集成功能"
+msgstr "整合功能"
+
+#: opt/theme-options.php:2995
+msgid "国际化"
+msgstr "國際化"
+
+#: opt/theme-options.php:3002
+msgid "站点国际化"
+msgstr "站點國際化"
+
+#: opt/theme-options.php:3003
+msgid "开启后，主题将为站点提供能力范围内的多语言支持"
+msgstr "開啟後，主題將為站點提供能力範圍內的多語言支援"
+
+#: opt/theme-options.php:3011
+msgid "代号是全站统一标识（设置项、语言标记、术语别名）；默认语言跟随「设置 → 常规 → 站点语言」。"
+msgstr "代號是全站統一標識（設定項、語言標記、術語別名）；預設語言跟隨「設定 → 一般 → 站點語言」。"
+
+#: opt/theme-options.php:3024
+msgid "默认语言"
+msgstr "預設語言"
+
+#: opt/theme-options.php:3025
+msgid "留空即跟随站点语言；只有站点语言不在启用列表里时才需要指定。"
+msgstr "留空即跟隨站點語言；只有站點語言不在啟用列表裡時才需要指定。"
+
+#: opt/theme-options.php:3038
+msgid "译文时效提示"
+msgstr "譯文時效提示"
+
+#: opt/theme-options.php:3039
+msgid "开启后，原文改动会让其余语言的译文标记为待同步，并在前台提示读者该页可能已过期"
+msgstr "開啟後，原文改動會讓其餘語言的譯文標記為待同步，並在前台提示讀者該頁可能已過期"
+
+#: opt/theme-options.php:3047
+msgid "自定义内容翻译"
+msgstr "自訂內容翻譯"
+
+#: opt/theme-options.php:3048
+msgid "以原文为键、语言代号为子键的 JSON。非主题自带文本会在首次渲染后自动收录，非默认语言的条目填上译文即可生效。"
+msgstr "以原文為鍵、語言代號為子鍵的 JSON。非主題自帶文字會在首次渲染後自動收錄，非預設語言的條目填上譯文即可生效。"
+
+#: opt/theme-options.php:73
+msgid "使用主题提供的llms.txt"
+msgstr "使用主題提供的llms.txt"
+
+#: opt/theme-options.php:80
+msgid "llms.txt 文章列表来源"
+msgstr "llms.txt 文章列表來源"
+
+#: opt/theme-options.php:81
+msgid "决定 llms.txt 中“文章”部分的内容"
+msgstr "決定 llms.txt 中「文章」部分的內容"
+
+#: opt/theme-options.php:84
+msgid "按最新"
+msgstr "按最新"
+
+#: opt/theme-options.php:85
+msgid "按浏览量"
+msgstr "按瀏覽量"
+
+#: opt/theme-options.php:86
+msgid "站长自定义"
+msgstr "站長自訂"
+
+#: opt/theme-options.php:94
+msgid "llms.txt 文章条数上限"
+msgstr "llms.txt 文章條數上限"
+
+#: opt/theme-options.php:95
+msgid "文件需要小到能进模型上下文，超出部分不会被列出"
+msgstr "檔案需要小到能進模型上下文，超出部分不會被列出"
+
+#: opt/theme-options.php:103
+msgid "llms.txt 自定义文章"
+msgstr "llms.txt 自訂文章"
+
+#: opt/theme-options.php:104
+msgid "按这里的顺序输出，失效或加密的文章会被忽略"
+msgstr "按這裡的順序輸出，失效或加密的文章會被忽略"
+
+#: inc/functions/llms/llms-txt.php:286
+msgid "站点地图"
+msgstr "站點地圖"
+
+#: inc/functions/llms/llms-txt.php:278
+msgid "RSS 订阅"
+msgstr "RSS 訂閱"
+
+#: inc/functions/llms/llms-txt.php:86
+msgid "站点语言：%s"
+msgstr "站點語言：%s"
+
+#: inc/functions/llms/llms-txt.php:91
+msgid "「文章」一节由站长指定。"
+msgstr "「文章」一節由站長指定。"
+
+#: inc/functions/llms/llms-txt.php:94
+msgid "「文章」一节最多列出 %d 篇，按%s排列；页面、分类、标签为全量。"
+msgstr "「文章」一節最多列出 %d 篇，按%s排列；頁面、分類、標籤為全量。"
+
+#: inc/functions/llms/llms-txt.php:96
+msgid "发布时间倒序"
+msgstr "發布時間倒序"
+
+#: inc/functions/llms/llms-txt.php:87
+msgid "链接结尾补上 .md（首页是 /index.md）或加 ?md 查询参数即可只取该页内容：文章页返回正文，列表页返回文章列表。"
+msgstr "連結結尾補上 .md（首頁是 /index.md）或加 ?md 查詢參數即可只取該頁內容：文章頁返回正文，列表頁返回文章列表。"
+
+#: opt/theme-options.php:320, opt/customizer/init.php:269
+msgid "站点布局"
+msgstr "站點佈局"
+
+#: opt/customizer/init.php:278
+msgid "内容布局"
+msgstr "內容佈局"
+
+#: opt/customizer/init.php:279
+msgid "需要编辑侧边栏可以前往「外观-小工具」"
+msgstr "需要編輯側邊欄可以前往「外觀-小工具」"
+
+#: opt/theme-options.php:329, opt/customizer/init.php:282
+msgid "单栏"
+msgstr "單欄"
+
+#: opt/theme-options.php:330, opt/customizer/init.php:283
+msgid "双栏"
+msgstr "雙欄"
+
+#: opt/theme-options.php:331, opt/customizer/init.php:284
+msgid "三栏"
+msgstr "三欄"
+
+#: opt/customizer/init.php:291
+msgid "第一栏内容位置"
+msgstr "第一欄內容位置"
+
+#: opt/theme-options.php:340, opt/customizer/init.php:292
+msgid "决定双栏时侧栏的位置，也决定三栏时另一栏的位置"
+msgstr "決定雙欄時側欄的位置，也決定三欄時另一欄的位置"
+
+#: opt/theme-options.php:342, opt/customizer/init.php:295
+msgid "左侧"
+msgstr "左側"
+
+#: opt/theme-options.php:343, opt/customizer/init.php:296
+msgid "右侧"
+msgstr "右側"
+
+#: opt/customizer/init.php:303
+msgid "正文宽度"
+msgstr "正文寬度"
+
+#: opt/theme-options.php:352, opt/customizer/init.php:304
+msgid "正文内容的最大宽度，屏幕放不下时先压缩正文"
+msgstr "正文內容的最大寬度，螢幕放不下時先壓縮正文"
+
+#: opt/customizer/init.php:320
+msgid "侧栏宽度"
+msgstr "側欄寬度"
+
+#: opt/theme-options.php:364, opt/customizer/init.php:321
+msgid "侧栏的最大宽度，空间不足时可收缩到 180px"
+msgstr "側欄的最大寬度，空間不足時可收縮到 180px"
+
+#: opt/theme-options.php:375, opt/customizer/init.php:337
+msgid "侧边栏组件背景"
+msgstr "側邊欄元件背景"
+
+#: opt/theme-options.php:382, opt/customizer/init.php:344
+msgid "侧边栏项目圆角"
+msgstr "側邊欄項目圓角"
+
+#: opt/theme-options.php:391
+msgid "区块化页面模板"
+msgstr "區塊化頁面模板"
+
+#: opt/theme-options.php:392
+msgid "启用后相关页面外观样式与功能可能不再受主题设置项控制，其排版请自行前往外观——设计自行编辑"
+msgstr "啟用後相關頁面外觀樣式與功能可能不再受主題設定項控制，其排版請自行前往外觀——設計自行編輯"
+
+#: opt/theme-options.php:405
+msgid "首页区块化"
+msgstr "首頁區塊化"
+
+#: opt/theme-options.php:427
+msgid "分类页区块化"
+msgstr "分類頁區塊化"
+
+#: opt/theme-options.php:455
+msgid "文章页区块化"
+msgstr "文章頁區塊化"
+
+#: opt/theme-options.php:456
+msgid "如果你需要使用主题经典的sakura样式目录，请在上方将内容布局设置为单栏，且不要在文章页设置右侧边栏（这不影响你设计多栏布局）"
+msgstr "如果你需要使用主題經典的sakura樣式目錄，請在上方將內容佈局設置為單欄，且不要在文章頁設置右側邊欄（這不影響你設計多欄佈局）"
+
+#: opt/theme-options.php:398, opt/customizer/init.php:365
+msgid "布局区块化"
+msgstr "佈局區塊化"
+
+#: opt/theme-options.php:478, opt/customizer/init.php:429
+msgid "404页区块化"
+msgstr "404頁區塊化"
+
+#: opt/customizer/init.php:373
+msgid "首页区块化（布局）"
+msgstr "首頁區塊化（佈局）"
+
+#: opt/customizer/init.php:381
+msgid "首页区块化（内容）"
+msgstr "首頁區塊化（內容）"
+
+#: opt/customizer/init.php:389
+msgid "分类页区块化（布局）"
+msgstr "分類頁區塊化（佈局）"
+
+#: opt/customizer/init.php:397
+msgid "分类页区块化（页头）"
+msgstr "分類頁區塊化（頁首）"
+
+#: opt/customizer/init.php:405
+msgid "分类页区块化（内容）"
+msgstr "分類頁區塊化（內容）"
+
+#: opt/customizer/init.php:413
+msgid "文章页区块化（布局）"
+msgstr "文章頁區塊化（佈局）"
+
+#: opt/customizer/init.php:421
+msgid "文章页区块化（页头）"
+msgstr "文章頁區塊化（頁首）"
+
+#: opt/customizer/init.php:422
+msgid "需要使用主题经典的 sakura 样式目录时，请在上方把内容布局设为单栏，且不要在文章页设置右侧边栏（不影响自定义多栏布局）"
+msgstr "需要使用主題經典的 sakura 樣式目錄時，請在上方把內容佈局設為單欄，且不要在文章頁設置右側邊欄（不影響自訂多欄佈局）"
+
+#: opt/customizer/init.php:518
+msgid "导航栏样式"
+msgstr "導覽列樣式"
+
+#: opt/theme-options.php:657, opt/customizer/init.php:637
+msgid "导航栏选项保持高亮"
+msgstr "導覽列選項保持高亮"
+
+#: opt/theme-options.php:658, opt/customizer/init.php:638
+msgid "当前页即为导航栏选项目标页面时，选项将会保持高亮状态"
+msgstr "當前頁即為導覽列選項目標頁面時，選項將會保持高亮狀態"
+
+#: opt/theme-options.php:857, opt/customizer/init.php:878
+msgid "页尾样式"
+msgstr "頁尾樣式"
+
+msgid "选择自定义后，前往后台「外观 → 设计 → 区块样板」编排页脚，同时下方部分选项将不再适用"
+msgstr "選擇自訂後，前往後台「外觀 → 設計 → 區塊樣板」編排頁尾，同時下方部分選項將不再適用"
+
+#: opt/theme-options.php:858
+msgid "选择自定义后，前往后台「外观 → 设计 → 区块样板 → 所有模板组件」编排页脚，同时下方部分选项将不再适用"
+msgstr "選擇自訂後，前往後台「外觀 → 設計 → 區塊樣板 → 所有模板元件」編排頁尾，同時下方部分選項將不再適用"
+
+#: opt/customizer/init.php:1397
+msgid "选择自定义后内置封面信息栏会失效，请前往「外观 → 设计」编辑自定义版面"
+msgstr "選擇自訂後內建封面資訊欄會失效，請前往「外觀 → 設計」編輯自訂版面"
+
+#: opt/theme-options.php:1284
+msgid "选择自定义后内置封面信息栏会失效，请前往后台的“外观——设计”中编辑自定义版面"
+msgstr "選擇自訂後內建封面資訊欄會失效，請前往後台的「外觀——設計」中編輯自訂版面"
+
+#: opt/theme-options.php:860, opt/customizer/init.php:882
+msgid "sakura经典样式"
+msgstr "sakura經典樣式"
+
+#: opt/theme-options.php:861, opt/customizer/init.php:883
+msgid "iro浮动样式"
+msgstr "iro浮動樣式"
+
+#: opt/theme-options.php:870, opt/customizer/init.php:891
+msgid "页尾内容布局"
+msgstr "頁尾內容佈局"
+
+#: opt/theme-options.php:873, opt/customizer/init.php:894
+msgid "居中"
+msgstr "置中"
+
+#: opt/theme-options.php:874, opt/customizer/init.php:895
+msgid "两列"
+msgstr "兩列"
+
+#: opt/theme-options.php:897
+msgid "版权、备案号等页脚文案"
+msgstr "版權、備案號等頁尾文案"
+
+#: opt/theme-options.php:905
+msgid "统计代码、脚本与样式等不可见代码，请确保它们安全。"
+msgstr "統計程式碼、腳本與樣式等不可見程式碼，請確保它們安全。"
+
+#: opt/theme-options.php:1283, opt/customizer/init.php:1396
+msgid "封面样式"
+msgstr "封面樣式"
+
+#: opt/theme-options.php:1485, opt/customizer/init.php:1742
+msgid "封面随机图API"
+msgstr "封面隨機圖API"
+
+#: opt/theme-options.php:1488, opt/customizer/init.php:1746
+msgid "主题内建"
+msgstr "主題內建"
+
+#: opt/theme-options.php:1497, opt/customizer/init.php:1760
+msgid "桌面端封面图片地址"
+msgstr "桌面端封面圖片地址"
+
+#: opt/customizer/init.php:1776
+msgid "填写图片地址或者随机图API，未填写则使用与桌面端图片相同的配置"
+msgstr "填寫圖片地址或者隨機圖API，未填寫則使用與桌面端圖片相同的配置"
+
+#: opt/theme-options.php:3163
+msgid "内建随机图API图片目录"
+msgstr "內建隨機圖API圖片目錄"
+
+#: opt/theme-options.php:3164
+msgid "主题内建随机图API的图片存储目录"
+msgstr "主題內建隨機圖API的圖片儲存目錄"
+
+#: opt/theme-options.php:1611
+msgid "首页波浪"
+msgstr "首頁波浪"
+
+#: opt/customizer/init.php:1829
+msgid "<p>首页波浪</p>"
+msgstr "<p>首頁波浪</p>"
+
+#: opt/theme-options.php:1617, opt/customizer/init.php:1835
+msgid "波浪开关"
+msgstr "波浪開關"
+
+#: opt/theme-options.php:1624, opt/customizer/init.php:1842
+msgid "波浪定位目标"
+msgstr "波浪定位目標"
+
+#: opt/theme-options.php:1626, opt/customizer/init.php:1845
+msgid "封面"
+msgstr "封面"
+
+#: opt/theme-options.php:1627, opt/customizer/init.php:1846
+msgid "窗口"
+msgstr "視窗"
+
+#: opt/theme-options.php:1635, opt/customizer/init.php:1853
+msgid "浅色模式波浪"
+msgstr "淺色模式波浪"
+
+#: opt/theme-options.php:1647, opt/customizer/init.php:1865
+msgid "深色模式波浪"
+msgstr "深色模式波浪"
+
+#: opt/theme-options.php:1637, opt/theme-options.php:1649, opt/customizer/init.php:1856
+msgid "白色"
+msgstr "白色"
+
+#: opt/theme-options.php:1638, opt/theme-options.php:1650, opt/customizer/init.php:1857
+msgid "水"
+msgstr "水"
+
+#: opt/theme-options.php:1639, opt/theme-options.php:1651, opt/customizer/init.php:1858
+msgid "星光"
+msgstr "星光"
+
+#: opt/theme-options.php:1659, opt/customizer/init.php:1877
+msgid "波浪浮动挂件"
+msgstr "波浪浮動掛件"
+
+#: opt/theme-options.php:1660, opt/customizer/init.php:1878
+msgid "在波浪上漂浮的可互动挂件，每行一张图；未选择图像的行会被忽略"
+msgstr "在波浪上漂浮的可互動掛件，每行一張圖；未選擇圖像的行會被忽略"
+
+#: opt/customizer/init.php:1882
+msgid "挂件"
+msgstr "掛件"
+
+#: opt/customizer/init.php:1884
+msgid "添加挂件"
+msgstr "新增掛件"
+
+#: opt/theme-options.php:1665, opt/customizer/init.php:1888
+msgid "图像链接"
+msgstr "圖片連結"
+
+#: opt/theme-options.php:1942, opt/theme-options.php:2068, opt/customizer/init.php:2070
+msgid "字数"
+msgstr "字數"
+
+#: opt/theme-options.php:1943, opt/theme-options.php:2069, opt/customizer/init.php:2071
+msgid "阅读时间"
+msgstr "閱讀時間"
+
+#: opt/theme-options.php:2070, opt/customizer/init.php:2192
+msgid "发布时间"
+msgstr "發布時間"
+
+#: opt/theme-options.php:2071, opt/customizer/init.php:2193
+msgid "最后更新时间"
+msgstr "最後更新時間"
+
+#: opt/theme-options.php:2072, opt/customizer/init.php:2194
+msgid "编辑链接（仅管理员显示）"
+msgstr "編輯連結（僅管理員顯示）"
+
+#: opt/customizer/init.php:2183
+msgid "文章头部显示信息"
+msgstr "文章頭部顯示資訊"
+
+#: opt/theme-options.php:2118, opt/customizer/init.php:2217
+msgid "文章排版样式"
+msgstr "文章排版樣式"
+
+#: opt/theme-options.php:1954, opt/customizer/init.php:2081
+msgid "始终且使用内建API"
+msgstr "始終且使用內建API"
+
+#: opt/customizer/init.php:111
+msgid "文章页展示的颜色将取自文章特色图片"
+msgstr "文章頁展示的顏色將取自文章特色圖片"
+
+#: opt/customizer/init.php:103
+msgid "关闭后使用下方配置的主题配色"
+msgstr "關閉後使用下方配置的主題配色"
+
+#: opt/customizer/init.php:995
+msgid "<p>播放器</p>"
+msgstr "<p>播放器</p>"
+
+#: opt/customizer/init.php:1002
+msgid "开启后页脚出现悬浮播放器，歌单由服务端解析后交给前端，非同源音频、封面与歌词会经服务端代理以避免跨域被拦截"
+msgstr "開啟後頁尾出現懸浮播放器，歌單由伺服器解析後交給前端，非同源音訊、封面與歌詞會經伺服器代理以避免跨域被攔截"
+
+#: opt/customizer/init.php:1030
+msgid "播放 VIP 歌曲时需要填写账号 Cookie，留空则仅能解析普通歌曲"
+msgstr "播放 VIP 歌曲時需要填寫帳號 Cookie，留空則僅能解析普通歌曲"
+
+#: opt/customizer/init.php:1044
+msgid ""
+"返回歌单 JSON 的接口地址，支持 {data:[...]}、{songs:[...]} 或直接数组，字段兼容"
+" name/title、artist/author、url/src、cover/pic、lrc/lyric"
+msgstr ""
+"返回歌單 JSON 的介面地址，支援 {data:[...]}、{songs:[...]} 或直接陣列，欄位相容"
+" name/title、artist/author、url/src、cover/pic、lrc/lyric"
+
+#: opt/customizer/init.php:1135
+msgid "如 mp3、flac，留空则按扩展名判断"
+msgstr "如 mp3、flac，留空則按副檔名判斷"
+
+#: opt/customizer/init.php:1104
+msgid "手动维护歌曲列表，音频地址为必填"
+msgstr "手動維護歌曲列表，音訊地址為必填"
+
+#: opt/customizer/init.php:1108
+msgid "歌曲"
+msgstr "歌曲"
+
+#: opt/customizer/init.php:1058
+msgid "自动收录上传目录中所有带封面的音乐，结果带缓存"
+msgstr "自動收錄上傳目錄中所有帶封面的音樂，結果帶快取"
+
+#: opt/theme-options.php:2344, opt/customizer/init.php:2435
+msgid "评论区评论IP地址"
+msgstr "留言區評論IP地址"
+
+#: opt/customizer/init.php:2436
+msgid "开启后评论区域会显示该条评论的 IP 归属地区"
+msgstr "開啟後留言區域會顯示該條留言的 IP 歸屬地區"
+
+#: opt/theme-options.php:2345
+msgid "开启之后页面评论区域将显示用户的IP对应地区地址"
+msgstr "開啟之後頁面留言區域將顯示使用者的IP對應地區地址"
+
+#: opt/theme-options.php:2352
+msgid "可用IP查询API"
+msgstr "可用IP查詢API"
+
+#: opt/theme-options.php:2353
+msgid "确认你的服务器能连接到以上API接口"
+msgstr "確認你的伺服器能連線到以上API介面"
+
+#: opt/customizer/init.php:2458
+msgid "开启后由主题发送评论回复通知，用户可在评论区选择是否接收；关闭后主题不介入，仅保留 WordPress 默认通知"
+msgstr "開啟後由主題發送留言回覆通知，使用者可在留言區選擇是否接收；關閉後主題不介入，僅保留 WordPress 預設通知"
+
+#: opt/theme-options.php:3177
+msgid "全站图像优化"
+msgstr "全站圖像優化"
+
+#: opt/theme-options.php:3178
+msgid "将源站所有图片优化至avif/webp，你的原图不会丢失"
+msgstr "將源站所有圖片優化至avif/webp，你的原圖不會遺失"
+
+#: opt/theme-options.php:3185
+msgid "优化图像质量"
+msgstr "優化圖像品質"
+
+#: opt/theme-options.php:3204
+msgid "调整优化质量会按新参数重新生成缓存，旧缓存文件会在七天后被自动回收，也可点击下方链接立即清理。"
+msgstr "調整優化品質會按新參數重新產生快取，舊快取檔案會在七天後被自動回收，也可點擊下方連結立即清理。"
+
+#: opt/theme-options.php:3214
+msgid "弱网优化"
+msgstr "弱網優化"
+
+#: opt/theme-options.php:3215
+msgid "开启后主题前后端将嗅探弱网特征，如果命中将削减图片/字体等资源"
+msgstr "開啟後主題前後端將嗅探弱網特徵，如果命中將削減圖片/字體等資源"
+
+#: opt/theme-options.php:3222
+msgid "随机图 API 策略"
+msgstr "隨機圖 API 策略"
+
+#: opt/theme-options.php:3223
+msgid ""
+"决定封面随机图是否需要在服务端预先解析出真实图片地址。跳转型接口（如返回 302"
+" 重定向）会让浏览器多一次往返才能开始下载图片，选「跳转」可在弱网优化生效时省掉这次往返；接口直接返回图片本体或地址时选「直出」。"
+msgstr ""
+"決定封面隨機圖是否需要在伺服器預先解析出真實圖片地址。跳轉型介面（如回傳 302"
+" 重定向）會讓瀏覽器多一次往返才能開始下載圖片，選「跳轉」可在弱網優化生效時省掉這次往返；介面直接回傳圖片本體或地址時選「直出」。"
+
+#: opt/theme-options.php:3225
+msgid "跳转（302）"
+msgstr "跳轉（302）"
+
+#: opt/theme-options.php:3226
+msgid "直出"
+msgstr "直出"
+
+#: opt/theme-options.php:2729
+msgid "登录页面背景图"
+msgstr "登入頁面背景圖"
+
+#: opt/theme-options.php:2732
+msgid "跟随封面"
+msgstr "跟隨封面"
+
+#: opt/theme-options.php:2741
+msgid "登录页自定义背景图"
+msgstr "登入頁自訂背景圖"
+
+#: opt/customizer/init.php:879
+msgid "选择自定义后，前往「外观 → 设计 → 区块样板」编排页脚，同时下方部分选项将不再适用"
+msgstr "選擇自訂後，前往「外觀 → 設計 → 區塊樣板」編排頁尾，同時下方部分選項將不再適用"
+
+#: opt/theme-options.php:139
+msgid "提供一些关于网站内容的描述，控制在300字以内"
+msgstr "提供一些關於網站內容的描述，控制在300字以內"
+
+#: opt/theme-options.php:145
+msgid "禁止页面被外站嵌入"
+msgstr "禁止頁面被外站嵌入"
+
+#: opt/theme-options.php:146
+msgid "开启后将禁止外站嵌入本站页面"
+msgstr "開啟後將禁止外站嵌入本站頁面"
+
+#: opt/theme-options.php:153
+msgid "禁止被跳转提及"
+msgstr "禁止被跳轉提及"
+
+#: opt/theme-options.php:154
+msgid "开启后用户跳转外部链接时浏览器将不会提及本站"
+msgstr "開啟後使用者跳轉外部連結時瀏覽器將不會提及本站"
+
+#: inc/theme_init/support.php:13
+msgid "侧栏"
+msgstr "側欄"
+
+#: inc/theme_init/support.php:150
+msgid "Sakurairo侧边栏一"
+msgstr "Sakurairo側邊欄一"
+
+#: inc/theme_init/support.php:160
+msgid "Sakurairo侧边栏二"
+msgstr "Sakurairo側邊欄二"
+
+#: inc/theme_init/support.php:152
+msgid "需启用至少双栏布局来使用它"
+msgstr "需啟用至少雙欄佈局來使用它"
+
+#: inc/theme_init/support.php:162
+msgid "需启用三栏布局来使用它"
+msgstr "需啟用三欄佈局來使用它"
+
+#: opt/theme-options.php:327
+msgid "你可以前往<a href=\"/wp-admin/widgets.php\"> 此处 </a>编辑侧边栏"
+msgstr "你可以前往<a href=\"/wp-admin/widgets.php\"> 此處 </a>編輯側邊欄"
+
+#: opt/theme-options.php:484
+msgid "其他"
+msgstr "其他"
+
+#: opt/theme-options.php:1286
+msgid "Sakura"
+msgstr "Sakura"
+
+#: inc/functions/content/post_words.php:55
+msgid "小于一分钟"
+msgstr "小於一分鐘"
+
+
 #~| msgid "Steam Cache"
 #~ msgid "Steam China"
 #~ msgstr "Steam 快取"
