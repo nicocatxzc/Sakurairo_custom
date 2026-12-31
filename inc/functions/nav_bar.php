@@ -9,7 +9,7 @@ function iro_get_menu($location)
     // 没有任何菜单，新建一个
     if (empty($menus)) {
 
-        $menu_id = wp_create_nav_menu(__('导航栏', 'iro'));
+        $menu_id = wp_create_nav_menu(__('导航栏', 'sakurairo'));
 
         // 添加首页链接
         wp_update_nav_menu_item($menu_id, 0, [
