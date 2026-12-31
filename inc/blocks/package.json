@@ -9,15 +9,15 @@
         "build": "wp-scripts build src/index.js"
     },
     "dependencies": {
-        "@wordpress/block-editor": "^14.21.0",
-        "@wordpress/blocks": "^14.15.0",
-        "@wordpress/components": "^29.12.0",
-        "@wordpress/dom-ready": "^4.55.0",
-        "@wordpress/element": "^6.46.0",
-        "@wordpress/hooks": "^4.55.0",
-        "@wordpress/i18n": "^5.26.0",
-        "@wordpress/icons": "^11.8.0",
-        "@wordpress/scripts": "^30.27.0",
+        "@wordpress/block-editor": "^20.3.1",
+        "@wordpress/blocks": "^17.4.1",
+        "@wordpress/components": "^45.2.1",
+        "@wordpress/dom-ready": "^5.4.1",
+        "@wordpress/element": "^10.4.1",
+        "@wordpress/hooks": "^5.4.1",
+        "@wordpress/i18n": "^7.4.1",
+        "@wordpress/icons": "^21.2.1",
+        "@wordpress/scripts": "^38.0.1",
         "lodash": "^4.18.1",
         "markdown-it-texmath": "^1.0.0"
     }
